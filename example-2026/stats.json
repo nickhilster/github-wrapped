@@ -1,0 +1,5997 @@
+{
+  "errors": [],
+  "contributions": {
+    "totalCommitContributions": 1404,
+    "totalPullRequestContributions": 115,
+    "totalIssueContributions": 27,
+    "totalPullRequestReviewContributions": 2,
+    "totalRepositoryContributions": 20,
+    "totalContributions_calendar": 10704
+  },
+  "calendar": {
+    "days_returned": 337,
+    "active_days": 285,
+    "busiest_day": {
+      "date": "2026-11-06",
+      "count": 364
+    },
+    "longest_streak_days": 88,
+    "longest_streak_start": "2026-09-06",
+    "longest_streak_end": "2026-12-02",
+    "per_month": {
+      "2026-01": 1,
+      "2026-02": 271,
+      "2026-03": 486,
+      "2026-04": 736,
+      "2026-05": 1102,
+      "2026-06": 1106,
+      "2026-07": 1127,
+      "2026-08": 1064,
+      "2026-09": 1749,
+      "2026-10": 1611,
+      "2026-11": 1420,
+      "2026-12": 31
+    },
+    "weekday_contributions": 7207,
+    "weekend_contributions": 3497,
+    "per_day": [
+      {
+        "date": "2026-01-01",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-02",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-03",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-04",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-05",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-06",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-07",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-08",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-09",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-10",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-11",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-12",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-13",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-14",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-15",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-16",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-17",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-18",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-19",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-20",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-21",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-22",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-23",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-24",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-25",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-26",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-27",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-28",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-29",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-30",
+        "contributionCount": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-31",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-01",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-02",
+        "contributionCount": 8,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-03",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-04",
+        "contributionCount": 3,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-05",
+        "contributionCount": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-06",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-07",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-08",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-09",
+        "contributionCount": 3,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-10",
+        "contributionCount": 9,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-11",
+        "contributionCount": 21,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-12",
+        "contributionCount": 44,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-13",
+        "contributionCount": 26,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-14",
+        "contributionCount": 13,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-15",
+        "contributionCount": 15,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-16",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-17",
+        "contributionCount": 25,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-18",
+        "contributionCount": 4,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-19",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-20",
+        "contributionCount": 6,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-21",
+        "contributionCount": 23,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-22",
+        "contributionCount": 3,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-23",
+        "contributionCount": 8,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-24",
+        "contributionCount": 11,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-25",
+        "contributionCount": 19,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-26",
+        "contributionCount": 12,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-27",
+        "contributionCount": 17,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-28",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-01",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-02",
+        "contributionCount": 12,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-03",
+        "contributionCount": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-04",
+        "contributionCount": 9,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-05",
+        "contributionCount": 44,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-06",
+        "contributionCount": 6,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-07",
+        "contributionCount": 30,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-08",
+        "contributionCount": 4,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-09",
+        "contributionCount": 6,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-10",
+        "contributionCount": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-11",
+        "contributionCount": 17,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-12",
+        "contributionCount": 8,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-13",
+        "contributionCount": 20,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-14",
+        "contributionCount": 77,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-15",
+        "contributionCount": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-16",
+        "contributionCount": 9,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-17",
+        "contributionCount": 60,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-18",
+        "contributionCount": 16,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-19",
+        "contributionCount": 5,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-20",
+        "contributionCount": 7,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-21",
+        "contributionCount": 43,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-22",
+        "contributionCount": 23,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-23",
+        "contributionCount": 21,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-24",
+        "contributionCount": 8,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-25",
+        "contributionCount": 12,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-26",
+        "contributionCount": 24,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-27",
+        "contributionCount": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-28",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-29",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-30",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-31",
+        "contributionCount": 20,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-01",
+        "contributionCount": 31,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-02",
+        "contributionCount": 7,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-03",
+        "contributionCount": 6,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-04",
+        "contributionCount": 49,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-05",
+        "contributionCount": 39,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-06",
+        "contributionCount": 11,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-07",
+        "contributionCount": 12,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-08",
+        "contributionCount": 11,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-09",
+        "contributionCount": 26,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-10",
+        "contributionCount": 33,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-11",
+        "contributionCount": 45,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-12",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-13",
+        "contributionCount": 7,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-14",
+        "contributionCount": 42,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-15",
+        "contributionCount": 54,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-16",
+        "contributionCount": 14,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-17",
+        "contributionCount": 27,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-18",
+        "contributionCount": 26,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-19",
+        "contributionCount": 19,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-20",
+        "contributionCount": 5,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-21",
+        "contributionCount": 13,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-22",
+        "contributionCount": 27,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-23",
+        "contributionCount": 13,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-24",
+        "contributionCount": 23,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-25",
+        "contributionCount": 31,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-26",
+        "contributionCount": 61,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-27",
+        "contributionCount": 13,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-28",
+        "contributionCount": 21,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-29",
+        "contributionCount": 31,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-30",
+        "contributionCount": 39,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-01",
+        "contributionCount": 3,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-02",
+        "contributionCount": 175,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-03",
+        "contributionCount": 53,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-04",
+        "contributionCount": 11,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-05",
+        "contributionCount": 28,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-06",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-07",
+        "contributionCount": 9,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-08",
+        "contributionCount": 28,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-09",
+        "contributionCount": 9,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-10",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-11",
+        "contributionCount": 9,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-12",
+        "contributionCount": 14,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-13",
+        "contributionCount": 30,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-14",
+        "contributionCount": 25,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-15",
+        "contributionCount": 21,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-16",
+        "contributionCount": 23,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-17",
+        "contributionCount": 42,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-18",
+        "contributionCount": 11,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-19",
+        "contributionCount": 32,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-20",
+        "contributionCount": 11,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-21",
+        "contributionCount": 15,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-22",
+        "contributionCount": 25,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-23",
+        "contributionCount": 192,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-24",
+        "contributionCount": 117,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-25",
+        "contributionCount": 38,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-26",
+        "contributionCount": 17,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-27",
+        "contributionCount": 27,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-28",
+        "contributionCount": 44,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-29",
+        "contributionCount": 35,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-30",
+        "contributionCount": 43,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-31",
+        "contributionCount": 15,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-01",
+        "contributionCount": 29,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-02",
+        "contributionCount": 3,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-03",
+        "contributionCount": 70,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-04",
+        "contributionCount": 25,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-05",
+        "contributionCount": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-06",
+        "contributionCount": 5,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-07",
+        "contributionCount": 6,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-08",
+        "contributionCount": 55,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-09",
+        "contributionCount": 38,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-10",
+        "contributionCount": 60,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-11",
+        "contributionCount": 99,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-12",
+        "contributionCount": 19,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-13",
+        "contributionCount": 71,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-14",
+        "contributionCount": 107,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-15",
+        "contributionCount": 67,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-16",
+        "contributionCount": 12,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-17",
+        "contributionCount": 61,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-18",
+        "contributionCount": 30,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-19",
+        "contributionCount": 47,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-20",
+        "contributionCount": 6,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-21",
+        "contributionCount": 13,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-22",
+        "contributionCount": 66,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-23",
+        "contributionCount": 44,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-24",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-25",
+        "contributionCount": 10,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-26",
+        "contributionCount": 29,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-27",
+        "contributionCount": 31,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-28",
+        "contributionCount": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-29",
+        "contributionCount": 48,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-30",
+        "contributionCount": 52,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-01",
+        "contributionCount": 71,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-02",
+        "contributionCount": 51,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-03",
+        "contributionCount": 35,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-04",
+        "contributionCount": 13,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-05",
+        "contributionCount": 25,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-06",
+        "contributionCount": 16,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-07",
+        "contributionCount": 35,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-08",
+        "contributionCount": 45,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-09",
+        "contributionCount": 46,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-10",
+        "contributionCount": 99,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-11",
+        "contributionCount": 1,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-12",
+        "contributionCount": 39,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-13",
+        "contributionCount": 12,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-14",
+        "contributionCount": 24,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-15",
+        "contributionCount": 53,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-16",
+        "contributionCount": 51,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-17",
+        "contributionCount": 62,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-18",
+        "contributionCount": 36,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-19",
+        "contributionCount": 50,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-20",
+        "contributionCount": 19,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-21",
+        "contributionCount": 17,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-22",
+        "contributionCount": 3,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-23",
+        "contributionCount": 14,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-24",
+        "contributionCount": 17,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-25",
+        "contributionCount": 82,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-26",
+        "contributionCount": 64,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-27",
+        "contributionCount": 14,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-28",
+        "contributionCount": 26,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-29",
+        "contributionCount": 18,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-30",
+        "contributionCount": 30,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-31",
+        "contributionCount": 59,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-01",
+        "contributionCount": 62,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-02",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-03",
+        "contributionCount": 72,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-04",
+        "contributionCount": 45,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-05",
+        "contributionCount": 15,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-06",
+        "contributionCount": 52,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-07",
+        "contributionCount": 56,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-08",
+        "contributionCount": 52,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-09",
+        "contributionCount": 65,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-10",
+        "contributionCount": 39,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-11",
+        "contributionCount": 6,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-12",
+        "contributionCount": 71,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-13",
+        "contributionCount": 79,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-14",
+        "contributionCount": 7,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-15",
+        "contributionCount": 18,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-16",
+        "contributionCount": 30,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-17",
+        "contributionCount": 54,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-18",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-19",
+        "contributionCount": 20,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-20",
+        "contributionCount": 40,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-21",
+        "contributionCount": 84,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-22",
+        "contributionCount": 47,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-23",
+        "contributionCount": 46,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-24",
+        "contributionCount": 51,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-25",
+        "contributionCount": 10,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-26",
+        "contributionCount": 25,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-27",
+        "contributionCount": 10,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-28",
+        "contributionCount": 5,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-29",
+        "contributionCount": 3,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-30",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-31",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-01",
+        "contributionCount": 2,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-02",
+        "contributionCount": 42,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-03",
+        "contributionCount": 30,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-04",
+        "contributionCount": 72,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-05",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-06",
+        "contributionCount": 26,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-07",
+        "contributionCount": 114,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-08",
+        "contributionCount": 26,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-09",
+        "contributionCount": 18,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-10",
+        "contributionCount": 28,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-11",
+        "contributionCount": 39,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-12",
+        "contributionCount": 187,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-13",
+        "contributionCount": 53,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-14",
+        "contributionCount": 22,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-15",
+        "contributionCount": 35,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-16",
+        "contributionCount": 22,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-17",
+        "contributionCount": 72,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-18",
+        "contributionCount": 76,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-19",
+        "contributionCount": 21,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-20",
+        "contributionCount": 83,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-21",
+        "contributionCount": 89,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-22",
+        "contributionCount": 66,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-23",
+        "contributionCount": 144,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-24",
+        "contributionCount": 33,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-25",
+        "contributionCount": 138,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-26",
+        "contributionCount": 51,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-27",
+        "contributionCount": 72,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-28",
+        "contributionCount": 50,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-29",
+        "contributionCount": 89,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-30",
+        "contributionCount": 49,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-01",
+        "contributionCount": 83,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-02",
+        "contributionCount": 80,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-03",
+        "contributionCount": 187,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-04",
+        "contributionCount": 72,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-05",
+        "contributionCount": 39,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-06",
+        "contributionCount": 52,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-07",
+        "contributionCount": 42,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-08",
+        "contributionCount": 38,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-09",
+        "contributionCount": 26,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-10",
+        "contributionCount": 35,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-11",
+        "contributionCount": 19,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-12",
+        "contributionCount": 52,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-13",
+        "contributionCount": 22,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-14",
+        "contributionCount": 15,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-15",
+        "contributionCount": 58,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-16",
+        "contributionCount": 39,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-17",
+        "contributionCount": 38,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-18",
+        "contributionCount": 110,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-19",
+        "contributionCount": 56,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-20",
+        "contributionCount": 50,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-21",
+        "contributionCount": 30,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-22",
+        "contributionCount": 22,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-23",
+        "contributionCount": 52,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-24",
+        "contributionCount": 52,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-25",
+        "contributionCount": 52,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-26",
+        "contributionCount": 80,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-27",
+        "contributionCount": 51,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-28",
+        "contributionCount": 22,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-29",
+        "contributionCount": 57,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-30",
+        "contributionCount": 39,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-31",
+        "contributionCount": 41,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-01",
+        "contributionCount": 37,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-02",
+        "contributionCount": 56,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-03",
+        "contributionCount": 44,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-04",
+        "contributionCount": 36,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-05",
+        "contributionCount": 59,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-06",
+        "contributionCount": 364,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-07",
+        "contributionCount": 60,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-08",
+        "contributionCount": 46,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-09",
+        "contributionCount": 69,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-10",
+        "contributionCount": 41,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-11",
+        "contributionCount": 14,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-12",
+        "contributionCount": 8,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-13",
+        "contributionCount": 88,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-14",
+        "contributionCount": 20,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-15",
+        "contributionCount": 12,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-16",
+        "contributionCount": 31,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-17",
+        "contributionCount": 41,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-18",
+        "contributionCount": 16,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-19",
+        "contributionCount": 3,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-20",
+        "contributionCount": 38,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-21",
+        "contributionCount": 42,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-22",
+        "contributionCount": 9,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-23",
+        "contributionCount": 30,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-24",
+        "contributionCount": 30,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-25",
+        "contributionCount": 29,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-26",
+        "contributionCount": 12,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-27",
+        "contributionCount": 23,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-28",
+        "contributionCount": 20,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-29",
+        "contributionCount": 108,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-30",
+        "contributionCount": 34,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-01",
+        "contributionCount": 26,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-02",
+        "contributionCount": 5,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-03",
+        "contributionCount": 0,
+        "weekday": 4
+      }
+    ]
+  },
+  "repo_universe_count": 157,
+  "repos_2026": [
+    {
+      "repo": "Teambotics-Inc/hermes-agent",
+      "created_at": "2026-11-17T16:05:49Z",
+      "pushed_at": "2026-11-20T21:04:13Z",
+      "primary_language": null,
+      "fork": true,
+      "private": false,
+      "commits_2026": 73785,
+      "first_commit_2026": {
+        "repo": "Teambotics-Inc/hermes-agent",
+        "date": "2026-01-08T08:57:51Z",
+        "message": "updates for stability and speed",
+        "sha": "6af6ff2"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-Inc/hermes-agent",
+        "date": "2026-11-17T13:10:19Z",
+        "message": "plugin-catalog: bump hermes-lang-cs to dffcfdd (sync with main f65af53f)",
+        "sha": "27e3893"
+      },
+      "languages": {
+        "Python": 131165533,
+        "TypeScript": 45233679,
+        "JavaScript": 3308771,
+        "Shell": 865959,
+        "PowerShell": 592366,
+        "TeX": 434546,
+        "CSS": 350603,
+        "Rust": 295808,
+        "Nix": 260586,
+        "HTML": 173290,
+        "BibTeX Style": 156486,
+        "DIGITAL Command Language": 46849,
+        "Dockerfile": 44179,
+        "MDX": 20473,
+        "Objective-C": 16350,
+        "C": 10890,
+        "C#": 8902,
+        "Just": 8031,
+        "AutoHotkey": 7730,
+        "Go Template": 2740,
+        "Batchfile": 1145,
+        "Makefile": 1054,
+        "Roff": 810,
+        "Io": 383,
+        "Ruby": 211,
+        "Perl": 132,
+        "BitBake": 95,
+        "Berry": 83,
+        "Charity": 71,
+        "Erlang": 55,
+        "C++": 51,
+        "xBase": 46,
+        "NewLisp": 45,
+        "QMake": 25,
+        "LOLCODE": 17,
+        "Common Lisp": 16,
+        "RenderScript": 14,
+        "Standard ML": 13,
+        "Nu": 10,
+        "IL Assembly": 9
+      },
+      "commits_2026_authored_nickhilster": 0
+    },
+    {
+      "repo": "nickhilster/clawd-on-mobile-teambotics",
+      "created_at": "2026-11-08T22:27:41Z",
+      "pushed_at": "2026-11-08T22:27:51Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 1575,
+      "first_commit_2026": {
+        "repo": "nickhilster/clawd-on-mobile-teambotics",
+        "date": "2026-03-18T09:57:23Z",
+        "message": "feat: Clawd \u684c\u5ba0 \u2014 \u5b8c\u6574\u5b9e\u73b0",
+        "sha": "02d00a4"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/clawd-on-mobile-teambotics",
+        "date": "2026-09-17T20:38:23Z",
+        "message": "chore: backup uncommitted changes (2026-09-17)",
+        "sha": "dbe526c"
+      },
+      "languages": {
+        "JavaScript": 7754096,
+        "Kotlin": 711612,
+        "HTML": 290968,
+        "CSS": 112134,
+        "Python": 46525,
+        "Shell": 45193,
+        "PowerShell": 16672,
+        "TypeScript": 10586,
+        "NSIS": 1371,
+        "Dockerfile": 354
+      },
+      "commits_2026_authored_nickhilster": 1
+    },
+    {
+      "repo": "Teambotics-OSS/deskbuddy",
+      "created_at": "2026-06-01T23:41:54Z",
+      "pushed_at": "2026-09-18T21:11:45Z",
+      "primary_language": "JavaScript",
+      "fork": true,
+      "private": false,
+      "commits_2026": 1453,
+      "first_commit_2026": {
+        "repo": "Teambotics-OSS/deskbuddy",
+        "date": "2026-03-18T09:57:23Z",
+        "message": "feat: Clawd \u684c\u5ba0 \u2014 \u5b8c\u6574\u5b9e\u73b0",
+        "sha": "02d00a4"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-OSS/deskbuddy",
+        "date": "2026-09-18T21:11:44Z",
+        "message": "fix: physics-theme movement never starts, and stays gated by freeRoam",
+        "sha": "a1fff11"
+      },
+      "languages": {
+        "JavaScript": 7623941,
+        "Kotlin": 718388,
+        "HTML": 302747,
+        "CSS": 121965,
+        "Python": 112750,
+        "Shell": 39468,
+        "TypeScript": 10620,
+        "PowerShell": 8338,
+        "NSIS": 1359,
+        "Dockerfile": 354
+      },
+      "commits_2026_authored_nickhilster": 94
+    },
+    {
+      "repo": "Teambotics-BackBurner/headroom-teambotics-mix",
+      "created_at": "2026-06-01T01:27:21Z",
+      "pushed_at": "2026-09-17T20:39:02Z",
+      "primary_language": "Python",
+      "fork": true,
+      "private": false,
+      "commits_2026": 1380,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/headroom-teambotics-mix",
+        "date": "2026-01-07T07:16:58Z",
+        "message": "Initial commit: Headroom SDK - LLM context optimization toolkit",
+        "sha": "9c7d451"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/headroom-teambotics-mix",
+        "date": "2026-09-17T20:38:59Z",
+        "message": "chore: backup uncommitted changes (2026-09-17)",
+        "sha": "4a707dc"
+      },
+      "languages": {
+        "Python": 10481040,
+        "Rust": 2512320,
+        "TypeScript": 372666,
+        "HTML": 172802,
+        "PowerShell": 62366,
+        "Shell": 61262,
+        "Dockerfile": 15367,
+        "PLpgSQL": 11669,
+        "C": 7497,
+        "Makefile": 6003,
+        "CSS": 1845,
+        "HCL": 1815,
+        "JavaScript": 1651
+      },
+      "commits_2026_authored_nickhilster": 4
+    },
+    {
+      "repo": "nickhilster/ryfine",
+      "created_at": "2026-05-27T22:55:02Z",
+      "pushed_at": "2026-12-01T20:43:55Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 963,
+      "first_commit_2026": {
+        "repo": "nickhilster/ryfine",
+        "date": "2026-05-27T16:00:00Z",
+        "message": "Initial RyFine import",
+        "sha": "77f61d5"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ryfine",
+        "date": "2026-12-01T20:43:48Z",
+        "message": "feat(voice): portable STT Memory Bank v2 (RY-138)",
+        "sha": "ed2a7b8"
+      },
+      "languages": {
+        "TypeScript": 3347276,
+        "HTML": 1177986,
+        "Astro": 648376,
+        "CSS": 269701,
+        "Rust": 221427,
+        "JavaScript": 202973,
+        "PLpgSQL": 70158,
+        "Kotlin": 53546,
+        "Python": 7636,
+        "Shell": 4557,
+        "PowerShell": 4430
+      },
+      "commits_2026_authored_nickhilster": 906
+    },
+    {
+      "repo": "nickhilster/ltb-buddy",
+      "created_at": "2026-01-24T17:24:30Z",
+      "pushed_at": "2026-11-30T23:01:05Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 871,
+      "first_commit_2026": {
+        "repo": "nickhilster/ltb-buddy",
+        "date": "2026-01-17T00:47:22Z",
+        "message": "Changes",
+        "sha": "8b201a6"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ltb-buddy",
+        "date": "2026-11-30T23:01:03Z",
+        "message": "fix(ci): pin the tslib leaf to the npm registry \u2014 esm.sh serves two builds interchangeably",
+        "sha": "39cc290"
+      },
+      "languages": {
+        "TypeScript": 2953096,
+        "HTML": 440354,
+        "JavaScript": 393829,
+        "PLpgSQL": 110690,
+        "PowerShell": 29417,
+        "CSS": 21311,
+        "Shell": 2582
+      },
+      "commits_2026_authored_nickhilster": 718
+    },
+    {
+      "repo": "nickhilster/portfolio-website",
+      "created_at": "2026-03-11T19:58:33Z",
+      "pushed_at": "2026-12-01T17:27:32Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 862,
+      "first_commit_2026": {
+        "repo": "nickhilster/portfolio-website",
+        "date": "2026-03-11T19:58:31Z",
+        "message": "chore: initial scaffold from Figma design",
+        "sha": "d24e5bc"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/portfolio-website",
+        "date": "2026-12-01T17:27:31Z",
+        "message": "Link the /voice showcase from the landing page hero",
+        "sha": "015b868"
+      },
+      "languages": {
+        "HTML": 3532129,
+        "TypeScript": 1545879,
+        "CSS": 230600,
+        "MDX": 162207,
+        "JavaScript": 90829,
+        "Astro": 8132,
+        "Shell": 51
+      },
+      "commits_2026_authored_nickhilster": 853
+    },
+    {
+      "repo": "nickhilster/noah-instinct-review",
+      "created_at": "2026-10-05T23:37:02Z",
+      "pushed_at": "2026-11-03T11:28:28Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 800,
+      "first_commit_2026": {
+        "repo": "nickhilster/noah-instinct-review",
+        "date": "2026-03-11T19:58:31Z",
+        "message": "chore: initial scaffold from Figma design",
+        "sha": "d24e5bc"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/noah-instinct-review",
+        "date": "2026-11-03T00:08:46Z",
+        "message": "Render Sidecar demo as standalone page (#8)",
+        "sha": "b29b850"
+      },
+      "languages": {
+        "HTML": 2489094,
+        "TypeScript": 1606347,
+        "MDX": 606298,
+        "Astro": 250719,
+        "CSS": 215125,
+        "JavaScript": 51850,
+        "Python": 50242,
+        "Mask": 2400,
+        "Shell": 51
+      },
+      "commits_2026_authored_nickhilster": 791
+    },
+    {
+      "repo": "nickhilster/kin-ubuntu",
+      "created_at": "2026-10-15T19:43:35Z",
+      "pushed_at": "2026-12-02T01:37:24Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 458,
+      "first_commit_2026": {
+        "repo": "nickhilster/kin-ubuntu",
+        "date": "2026-10-15T19:43:37Z",
+        "message": "Initial commit",
+        "sha": "f7518ef"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/kin-ubuntu",
+        "date": "2026-12-02T01:37:23Z",
+        "message": "Archive 2026-12-01 Copilot conversation: continuity capture, Focus Compass, Baymax",
+        "sha": "4626d41"
+      },
+      "languages": {
+        "Python": 162438
+      },
+      "commits_2026_authored_nickhilster": 456
+    },
+    {
+      "repo": "nickhilster/BLOGS",
+      "created_at": "2026-09-25T12:04:47Z",
+      "pushed_at": "2026-12-02T04:18:57Z",
+      "primary_language": "MDX",
+      "fork": false,
+      "private": false,
+      "commits_2026": 437,
+      "first_commit_2026": {
+        "repo": "nickhilster/BLOGS",
+        "date": "2026-05-19T21:50:13Z",
+        "message": "feat(blog): add admin blog management and Astro blog site",
+        "sha": "6e6ef60"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/BLOGS",
+        "date": "2026-12-02T04:18:54Z",
+        "message": "Publish Not Yet. on TeamBotics blog",
+        "sha": "8e3a88f"
+      },
+      "languages": {
+        "MDX": 721909,
+        "Astro": 587498,
+        "TypeScript": 270357,
+        "HTML": 218616,
+        "CSS": 91731,
+        "JavaScript": 12044,
+        "Mask": 2400
+      },
+      "commits_2026_authored_nickhilster": 433
+    },
+    {
+      "repo": "nickhilster/standing-agents",
+      "created_at": "2026-10-04T23:03:14Z",
+      "pushed_at": "2026-11-12T14:11:14Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 421,
+      "first_commit_2026": {
+        "repo": "nickhilster/standing-agents",
+        "date": "2026-10-04T23:07:05Z",
+        "message": "docs: define Standing Agents runtime",
+        "sha": "1123ecd"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/standing-agents",
+        "date": "2026-11-12T14:11:09Z",
+        "message": "shift-manager: persist 2026-11-12 0908 handoff",
+        "sha": "eee0ffe"
+      },
+      "languages": {
+        "HTML": 1393960,
+        "JavaScript": 5935
+      },
+      "commits_2026_authored_nickhilster": 421
+    },
+    {
+      "repo": "nickhilster/teambotics-website",
+      "created_at": "2026-04-23T22:04:16Z",
+      "pushed_at": "2026-12-02T14:08:39Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 373,
+      "first_commit_2026": {
+        "repo": "nickhilster/teambotics-website",
+        "date": "2026-04-23T22:03:48Z",
+        "message": "feat: launch initial teambotics site",
+        "sha": "fe6d17d"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/teambotics-website",
+        "date": "2026-12-02T14:08:38Z",
+        "message": "c22: Senate adopts committee report Dec 1, bill at third reading",
+        "sha": "f67cf62"
+      },
+      "languages": {
+        "TypeScript": 1213507,
+        "HTML": 299997,
+        "CSS": 185001,
+        "Astro": 35084,
+        "JavaScript": 20452,
+        "Python": 312
+      },
+      "commits_2026_authored_nickhilster": 352
+    },
+    {
+      "repo": "nickhilster/openpets",
+      "created_at": "2026-11-08T22:27:52Z",
+      "pushed_at": "2026-11-08T22:28:00Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 254,
+      "first_commit_2026": {
+        "repo": "nickhilster/openpets",
+        "date": "2026-05-10T11:30:48Z",
+        "message": "Releasing version 2",
+        "sha": "33b0c22"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/openpets",
+        "date": "2026-07-11T15:11:34Z",
+        "message": "Remove unused stdio transport and improve cleanup in MCP contract check",
+        "sha": "cde6e35"
+      },
+      "languages": {
+        "TypeScript": 2460037,
+        "JavaScript": 290735,
+        "CSS": 34065,
+        "PowerShell": 2325,
+        "HTML": 625
+      },
+      "commits_2026_authored_nickhilster": 0
+    },
+    {
+      "repo": "nickhilster/Code2Motion",
+      "created_at": "2026-04-26T01:26:03Z",
+      "pushed_at": "2026-11-27T17:32:08Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 185,
+      "first_commit_2026": {
+        "repo": "nickhilster/Code2Motion",
+        "date": "2026-04-26T01:26:00Z",
+        "message": "chore: initial Code2Motion monorepo scaffold",
+        "sha": "7ae40a4"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Code2Motion",
+        "date": "2026-11-24T21:20:04Z",
+        "message": "Add click-to-load Neon Grid demo to desktop apps page",
+        "sha": "45b4289"
+      },
+      "languages": {
+        "TypeScript": 1708997,
+        "JavaScript": 630127,
+        "HTML": 422354,
+        "Rust": 62996,
+        "CSS": 58031,
+        "PLpgSQL": 39383,
+        "Python": 37470,
+        "Java": 4315
+      },
+      "commits_2026_authored_nickhilster": 177
+    },
+    {
+      "repo": "nickhilster/Teambotics",
+      "created_at": "2026-09-19T16:16:27Z",
+      "pushed_at": "2026-11-30T15:03:18Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 185,
+      "first_commit_2026": {
+        "repo": "nickhilster/Teambotics",
+        "date": "2026-09-19T16:30:43Z",
+        "message": "Initialize Teambotics knowledge hub",
+        "sha": "5080a57"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Teambotics",
+        "date": "2026-11-29T16:58:42Z",
+        "message": "LTB Buddy Lead \u00a78A: correct the responsibility rationale \u2014 tenant is filer/publisher of their own case (platform, tool-integrity duty); TeamBotics publishes only its own content",
+        "sha": "8b182d1"
+      },
+      "languages": {
+        "HTML": 80648,
+        "Python": 61300
+      },
+      "commits_2026_authored_nickhilster": 185
+    },
+    {
+      "repo": "nickhilster/hangar",
+      "created_at": "2026-09-07T00:26:44Z",
+      "pushed_at": "2026-11-27T18:54:12Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 172,
+      "first_commit_2026": {
+        "repo": "nickhilster/hangar",
+        "date": "2026-06-08T22:22:51Z",
+        "message": "Initial commit",
+        "sha": "668cd13"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/hangar",
+        "date": "2026-11-27T18:54:12Z",
+        "message": "docs: record cross-repo media archive policy",
+        "sha": "4d7f615"
+      },
+      "languages": {
+        "HTML": 355385,
+        "Python": 329998,
+        "JavaScript": 217157,
+        "TypeScript": 179305,
+        "CSS": 447
+      },
+      "commits_2026_authored_nickhilster": 172
+    },
+    {
+      "repo": "nickhilster/DyKnow",
+      "created_at": "2026-09-23T03:57:43Z",
+      "pushed_at": "2026-11-25T15:11:10Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 153,
+      "first_commit_2026": {
+        "repo": "nickhilster/DyKnow",
+        "date": "2026-05-23T16:13:24Z",
+        "message": "chore: bootstrap dyknow workspace",
+        "sha": "35643c5"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/DyKnow",
+        "date": "2026-11-25T15:11:09Z",
+        "message": "chore: initialize TrackerBuddy (DyKnow, DY)",
+        "sha": "7421e4f"
+      },
+      "languages": {
+        "TypeScript": 684801,
+        "HTML": 41651,
+        "JavaScript": 11602,
+        "CSS": 9173
+      },
+      "commits_2026_authored_nickhilster": 153
+    },
+    {
+      "repo": "nickhilster/groundedai-saas-plan",
+      "created_at": "2026-04-16T03:58:32Z",
+      "pushed_at": "2026-04-16T21:44:51Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 121,
+      "first_commit_2026": {
+        "repo": "nickhilster/groundedai-saas-plan",
+        "date": "2026-03-11T19:58:31Z",
+        "message": "chore: initial scaffold from Figma design",
+        "sha": "d24e5bc"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/groundedai-saas-plan",
+        "date": "2026-04-16T21:44:46Z",
+        "message": "fix(chat): move onboarding dismiss helper above escape handler",
+        "sha": "5e33138"
+      },
+      "languages": {
+        "TypeScript": 760794,
+        "CSS": 92972,
+        "PLpgSQL": 2998,
+        "HTML": 1850,
+        "JavaScript": 1192
+      },
+      "commits_2026_authored_nickhilster": 114
+    },
+    {
+      "repo": "nickhilster/operation-front-door",
+      "created_at": "2026-11-06T16:12:13Z",
+      "pushed_at": "2026-11-07T05:02:21Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 115,
+      "first_commit_2026": {
+        "repo": "nickhilster/operation-front-door",
+        "date": "2026-11-06T16:12:15Z",
+        "message": "Initial commit",
+        "sha": "395ee94"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/operation-front-door",
+        "date": "2026-11-07T05:02:20Z",
+        "message": "Add harvest manifest for full screenshot capture archive (2026-11-06)",
+        "sha": "ea206b8"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 115
+    },
+    {
+      "repo": "nickhilster/boardy-investigation",
+      "created_at": "2026-10-26T15:23:52Z",
+      "pushed_at": "2026-10-26T15:31:10Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 105,
+      "first_commit_2026": {
+        "repo": "nickhilster/boardy-investigation",
+        "date": "2026-10-26T15:23:54Z",
+        "message": "Initial commit",
+        "sha": "2821ef4"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/boardy-investigation",
+        "date": "2026-10-26T15:31:09Z",
+        "message": "Archive: 03-corpus/WhatsApp Chat with Boardy WhatsApp.txt",
+        "sha": "1d13c50"
+      },
+      "languages": {
+        "HTML": 138882
+      },
+      "commits_2026_authored_nickhilster": 105
+    },
+    {
+      "repo": "nickhilster/BoardyAnimated",
+      "created_at": "2026-07-28T17:52:26Z",
+      "pushed_at": "2026-11-05T22:31:46Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 103,
+      "first_commit_2026": {
+        "repo": "nickhilster/BoardyAnimated",
+        "date": "2026-07-28T17:52:30Z",
+        "message": "Initial commit",
+        "sha": "158fb9e"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/BoardyAnimated",
+        "date": "2026-11-05T22:31:46Z",
+        "message": "Merge pull request #9 from nickhilster/case-study-redesign",
+        "sha": "cc6b76c"
+      },
+      "languages": {
+        "TypeScript": 345666,
+        "HTML": 114540,
+        "CSS": 97155,
+        "Python": 34716,
+        "JavaScript": 20552,
+        "Shell": 3135
+      },
+      "commits_2026_authored_nickhilster": 101
+    },
+    {
+      "repo": "nickhilster/MDownManager",
+      "created_at": "2026-06-14T18:36:51Z",
+      "pushed_at": "2026-11-24T21:18:38Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 93,
+      "first_commit_2026": {
+        "repo": "nickhilster/MDownManager",
+        "date": "2026-06-14T18:37:08Z",
+        "message": "Initial commit \u2014 MDownManager v0.1",
+        "sha": "5e02450"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/MDownManager",
+        "date": "2026-11-24T21:18:28Z",
+        "message": "site: add click-to-play product walkthrough",
+        "sha": "7d2a8bc"
+      },
+      "languages": {
+        "TypeScript": 325479,
+        "Rust": 142332,
+        "HTML": 101056,
+        "CSS": 15793,
+        "Python": 4307,
+        "JavaScript": 3020
+      },
+      "commits_2026_authored_nickhilster": 93
+    },
+    {
+      "repo": "nickhilster/ai-usage-viewer",
+      "created_at": "2026-09-28T12:40:31Z",
+      "pushed_at": "2026-11-08T22:44:24Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 93,
+      "first_commit_2026": {
+        "repo": "nickhilster/ai-usage-viewer",
+        "date": "2026-05-25T11:56:30Z",
+        "message": "Initial commit",
+        "sha": "5feb57f"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ai-usage-viewer",
+        "date": "2026-10-17T22:04:58Z",
+        "message": "feat: add Muse usage provider",
+        "sha": "229a93f"
+      },
+      "languages": {
+        "JavaScript": 429151,
+        "HTML": 17953,
+        "PowerShell": 2229
+      },
+      "commits_2026_authored_nickhilster": 15
+    },
+    {
+      "repo": "nickhilster/RedactorBuddy",
+      "created_at": "2026-06-10T20:47:06Z",
+      "pushed_at": "2026-11-24T21:18:40Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 80,
+      "first_commit_2026": {
+        "repo": "nickhilster/RedactorBuddy",
+        "date": "2026-06-10T20:14:16Z",
+        "message": "feat: initial local-financial-redactor implementation (CLI + pipeline)",
+        "sha": "8283fd4"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/RedactorBuddy",
+        "date": "2026-11-24T21:18:29Z",
+        "message": "site: add click-to-play product walkthrough",
+        "sha": "95a6db0"
+      },
+      "languages": {
+        "Python": 303803,
+        "HTML": 155594,
+        "TypeScript": 60174,
+        "CSS": 17323,
+        "PowerShell": 15787,
+        "Rust": 6548,
+        "JavaScript": 3424
+      },
+      "commits_2026_authored_nickhilster": 80
+    },
+    {
+      "repo": "nickhilster/fragileware",
+      "created_at": "2026-11-08T02:28:30Z",
+      "pushed_at": "2026-11-13T15:21:44Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 76,
+      "first_commit_2026": {
+        "repo": "nickhilster/fragileware",
+        "date": "2026-11-08T02:28:45Z",
+        "message": "Initial commit: fragileware.com site code (README)",
+        "sha": "687dada"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/fragileware",
+        "date": "2026-11-13T15:21:44Z",
+        "message": "README: canonical index \u2014 slate 2 assets (Page 9 beat-4 frame + treatment, Page 8 frames, Page 2 frame-3 v2)",
+        "sha": "15b571c"
+      },
+      "languages": {
+        "HTML": 55979
+      },
+      "commits_2026_authored_nickhilster": 76
+    },
+    {
+      "repo": "nickhilster/working-surface",
+      "created_at": "2026-09-12T21:47:52Z",
+      "pushed_at": "2026-10-01T22:29:17Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 64,
+      "first_commit_2026": {
+        "repo": "nickhilster/working-surface",
+        "date": "2026-09-12T21:47:47Z",
+        "message": "docs: add product specs and implementation plan",
+        "sha": "b481791"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/working-surface",
+        "date": "2026-10-01T22:29:17Z",
+        "message": "chore(brand): fix TrackerBuddy links and Teambotics casing (#4)",
+        "sha": "712332a"
+      },
+      "languages": {
+        "JavaScript": 98623,
+        "HTML": 59043,
+        "TypeScript": 28455
+      },
+      "commits_2026_authored_nickhilster": 64
+    },
+    {
+      "repo": "nickhilster/jd-microsites",
+      "created_at": "2026-11-14T20:54:12Z",
+      "pushed_at": "2026-12-01T15:25:22Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 62,
+      "first_commit_2026": {
+        "repo": "nickhilster/jd-microsites",
+        "date": "2026-11-14T20:54:16Z",
+        "message": "Initialise jd-microsites (GitHub Pages host for application microsites)",
+        "sha": "90656f2"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/jd-microsites",
+        "date": "2026-12-01T15:25:22Z",
+        "message": "Pencil SPM Workflows microsite",
+        "sha": "aff2665"
+      },
+      "languages": {
+        "HTML": 612205
+      },
+      "commits_2026_authored_nickhilster": 62
+    },
+    {
+      "repo": "nickhilster/hermes-agent",
+      "created_at": "2026-11-17T21:29:33Z",
+      "pushed_at": "2026-11-25T14:29:55Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 61,
+      "first_commit_2026": {
+        "repo": "nickhilster/hermes-agent",
+        "date": "2026-11-17T21:33:29Z",
+        "message": "Seed: README \u2014 Hermes, Bro! project home",
+        "sha": "c6284cc"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/hermes-agent",
+        "date": "2026-11-25T14:29:55Z",
+        "message": "Restore docs/11: Glyph state sheet (KH-1 production spec) \u2014 blob-identical to 905d0634, lost from main in the docs reorganization",
+        "sha": "5ef4fcb"
+      },
+      "languages": {
+        "HTML": 70959
+      },
+      "commits_2026_authored_nickhilster": 61
+    },
+    {
+      "repo": "nickhilster/CodeConductor",
+      "created_at": "2026-03-22T20:09:32Z",
+      "pushed_at": "2026-10-27T01:33:47Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 49,
+      "first_commit_2026": {
+        "repo": "nickhilster/CodeConductor",
+        "date": "2026-03-22T20:15:34Z",
+        "message": "feat: initial project scaffold \u2014 Phase 1 core library",
+        "sha": "5b78cad"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/CodeConductor",
+        "date": "2026-10-04T00:05:10Z",
+        "message": "docs: stop pointing contributors at Linear (#5)",
+        "sha": "9466553"
+      },
+      "languages": {
+        "JavaScript": 589432,
+        "HTML": 225326,
+        "TypeScript": 12061,
+        "CSS": 10922
+      },
+      "commits_2026_authored_nickhilster": 48
+    },
+    {
+      "repo": "nickhilster/instinct-dashboard",
+      "created_at": "2026-10-10T19:49:15Z",
+      "pushed_at": "2026-11-03T11:28:19Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 46,
+      "first_commit_2026": {
+        "repo": "nickhilster/instinct-dashboard",
+        "date": "2026-10-10T19:49:04Z",
+        "message": "Build Instinct mobile dashboard prototype",
+        "sha": "42d3380"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/instinct-dashboard",
+        "date": "2026-10-25T22:08:56Z",
+        "message": "Merge pull request #23 from nickhilster/instinct/library-section",
+        "sha": "2e829b3"
+      },
+      "languages": {
+        "JavaScript": 208716,
+        "TypeScript": 152929,
+        "CSS": 78853,
+        "HTML": 1421
+      },
+      "commits_2026_authored_nickhilster": 27
+    },
+    {
+      "repo": "nickhilster/DJ-poko",
+      "created_at": "2026-09-10T13:18:37Z",
+      "pushed_at": "2026-09-30T01:47:40Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 45,
+      "first_commit_2026": {
+        "repo": "nickhilster/DJ-poko",
+        "date": "2026-09-10T13:18:36Z",
+        "message": "Initialize DJ-poko clean-room foundation",
+        "sha": "fffe826"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/DJ-poko",
+        "date": "2026-09-27T19:28:43Z",
+        "message": "docs: file DJ-7, the real blocker on visual verification",
+        "sha": "5e3035a"
+      },
+      "languages": {
+        "TypeScript": 131746,
+        "HTML": 24131,
+        "Rust": 9668,
+        "Python": 6201,
+        "CSS": 1530
+      },
+      "commits_2026_authored_nickhilster": 45
+    },
+    {
+      "repo": "nickhilster/AgentSurface",
+      "created_at": "2026-09-07T14:30:06Z",
+      "pushed_at": "2026-12-01T18:43:17Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 44,
+      "first_commit_2026": {
+        "repo": "nickhilster/AgentSurface",
+        "date": "2026-09-07T14:30:07Z",
+        "message": "Initial commit",
+        "sha": "d2d9d9f"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/AgentSurface",
+        "date": "2026-10-20T19:42:20Z",
+        "message": "feat: add local dynamic catalog discovery demo",
+        "sha": "2b8949c"
+      },
+      "languages": {
+        "TypeScript": 271371,
+        "JavaScript": 843
+      },
+      "commits_2026_authored_nickhilster": 44
+    },
+    {
+      "repo": "nickhilster/audio-studio",
+      "created_at": "2026-09-24T17:05:13Z",
+      "pushed_at": "2026-10-03T23:31:37Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 42,
+      "first_commit_2026": {
+        "repo": "nickhilster/audio-studio",
+        "date": "2026-09-24T17:05:55Z",
+        "message": "chore: initialize Audio Studio",
+        "sha": "88d76fc"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/audio-studio",
+        "date": "2026-10-03T23:31:37Z",
+        "message": "Merge pull request #1 from nickhilster/tracker/drafted-tickets",
+        "sha": "c67cb38"
+      },
+      "languages": {
+        "Python": 265672,
+        "HTML": 53482,
+        "JavaScript": 21694,
+        "CSS": 2959,
+        "PowerShell": 1967
+      },
+      "commits_2026_authored_nickhilster": 42
+    },
+    {
+      "repo": "nickhilster/poko",
+      "created_at": "2026-08-08T22:28:14Z",
+      "pushed_at": "2026-11-03T11:28:31Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 42,
+      "first_commit_2026": {
+        "repo": "nickhilster/poko",
+        "date": "2026-08-08T22:09:17Z",
+        "message": "Initial Poko core from Boardy",
+        "sha": "00703e5"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/poko",
+        "date": "2026-10-01T22:28:34Z",
+        "message": "chore(brand): apply Teambotics canonical-name rule and credit line (#3)",
+        "sha": "4cba740"
+      },
+      "languages": {
+        "JavaScript": 8132189,
+        "Kotlin": 721647,
+        "CSS": 179635,
+        "HTML": 156963,
+        "Python": 77788,
+        "Shell": 39009,
+        "TypeScript": 10565,
+        "PowerShell": 8319,
+        "NSIS": 1339,
+        "Dockerfile": 354
+      },
+      "commits_2026_authored_nickhilster": 42
+    },
+    {
+      "repo": "nickhilster/claim-checker",
+      "created_at": "2026-10-21T13:47:55Z",
+      "pushed_at": "2026-11-18T12:09:04Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 39,
+      "first_commit_2026": {
+        "repo": "nickhilster/claim-checker",
+        "date": "2026-10-21T13:47:57Z",
+        "message": "Initial commit",
+        "sha": "63eb2f0"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/claim-checker",
+        "date": "2026-11-18T12:09:04Z",
+        "message": "test: remove PAT write probe",
+        "sha": "fbb9be1"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 39
+    },
+    {
+      "repo": "nickhilster/operate-ubuntu",
+      "created_at": "2026-11-29T17:58:14Z",
+      "pushed_at": "2026-11-29T19:27:10Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 38,
+      "first_commit_2026": {
+        "repo": "nickhilster/operate-ubuntu",
+        "date": "2026-11-29T17:58:15Z",
+        "message": "Initial commit",
+        "sha": "6994399"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/operate-ubuntu",
+        "date": "2026-11-29T18:41:15Z",
+        "message": "Link current Ubuntu Desktop upgrade procedure",
+        "sha": "2443e91"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 38
+    },
+    {
+      "repo": "nickhilster/ryfine-c2m",
+      "created_at": "2026-11-10T03:07:41Z",
+      "pushed_at": "2026-11-10T04:05:10Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 38,
+      "first_commit_2026": {
+        "repo": "nickhilster/ryfine-c2m",
+        "date": "2026-11-10T03:07:52Z",
+        "message": "Phase 1: RyFine Seed of Life c2merse \u2014 web version animating exactly as in RyFine, Phase 2 controls documented",
+        "sha": "d0f24cf"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ryfine-c2m",
+        "date": "2026-11-10T04:05:03Z",
+        "message": "v0.2 review fix: restore RyFine's line-dots with controls, kept light",
+        "sha": "18883fe"
+      },
+      "languages": {
+        "HTML": 52088,
+        "CSS": 18526,
+        "TypeScript": 14700,
+        "Python": 3291
+      },
+      "commits_2026_authored_nickhilster": 38
+    },
+    {
+      "repo": "Teambotics-BackBurner/agentsync",
+      "created_at": "2026-02-21T04:31:14Z",
+      "pushed_at": "2026-03-19T00:55:33Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 36,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/agentsync",
+        "date": "2026-02-21T04:31:02Z",
+        "message": "Initial commit \u2014 AgentSync VS Code extension",
+        "sha": "e6f33ce"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/agentsync",
+        "date": "2026-03-19T00:44:52Z",
+        "message": "Merge pull request #7 from nickhilster/copilot/update-master-branch",
+        "sha": "4829ae7"
+      },
+      "languages": {
+        "JavaScript": 702236,
+        "Shell": 800
+      },
+      "commits_2026_authored_nickhilster": 24
+    },
+    {
+      "repo": "nickhilster/BOSS",
+      "created_at": "2026-09-18T13:49:37Z",
+      "pushed_at": "2026-09-23T17:58:56Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 35,
+      "first_commit_2026": {
+        "repo": "nickhilster/BOSS",
+        "date": "2026-06-30T01:24:20Z",
+        "message": "chore: project setup \u2014 typescript, vite, mcp sdk, commander",
+        "sha": "f264657"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/BOSS",
+        "date": "2026-09-18T13:49:51Z",
+        "message": "chore: add TrackerBuddy and track Teambotics ecosystem integration work",
+        "sha": "0df8fca"
+      },
+      "languages": {
+        "TypeScript": 64140,
+        "HTML": 27703,
+        "CSS": 934
+      },
+      "commits_2026_authored_nickhilster": 35
+    },
+    {
+      "repo": "nickhilster/Project-OPS",
+      "created_at": "2026-06-08T22:24:10Z",
+      "pushed_at": "2026-10-01T22:28:57Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 33,
+      "first_commit_2026": {
+        "repo": "nickhilster/Project-OPS",
+        "date": "2026-06-08T22:22:51Z",
+        "message": "Initial commit",
+        "sha": "668cd13"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Project-OPS",
+        "date": "2026-10-01T22:28:57Z",
+        "message": "Brand: add Teambotics credit line to sidebar (#1)",
+        "sha": "0577933"
+      },
+      "languages": {
+        "TypeScript": 125583,
+        "HTML": 27756,
+        "CSS": 447,
+        "JavaScript": 105
+      },
+      "commits_2026_authored_nickhilster": 33
+    },
+    {
+      "repo": "nickhilster/TribalScale-interview",
+      "created_at": "2026-09-30T15:45:51Z",
+      "pushed_at": "2026-10-17T21:39:32Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 33,
+      "first_commit_2026": {
+        "repo": "nickhilster/TribalScale-interview",
+        "date": "2026-09-30T15:45:28Z",
+        "message": "Add TribalScale interview and accessibility audit artifacts",
+        "sha": "2444943"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/TribalScale-interview",
+        "date": "2026-10-01T02:11:06Z",
+        "message": "add verified LTB Buddy retrieval evidence",
+        "sha": "ef4a928"
+      },
+      "languages": {
+        "HTML": 774527,
+        "JavaScript": 131326,
+        "CSS": 42010
+      },
+      "commits_2026_authored_nickhilster": 33
+    },
+    {
+      "repo": "nickhilster/EternalSunshine.md",
+      "created_at": "2026-10-24T12:48:35Z",
+      "pushed_at": "2026-11-02T17:29:51Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 32,
+      "first_commit_2026": {
+        "repo": "nickhilster/EternalSunshine.md",
+        "date": "2026-10-24T12:48:47Z",
+        "message": "Eternal Sunshine archive: README \u2014 orientation, handling rules, reading order",
+        "sha": "3e5b072"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/EternalSunshine.md",
+        "date": "2026-11-02T17:29:51Z",
+        "message": "docs: caretaker index \u2014 Eternal Sunshine surfacing protocol addendum (2026-11-02)",
+        "sha": "2897489"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 32
+    },
+    {
+      "repo": "nickhilster/FileBuddy",
+      "created_at": "2026-10-04T10:48:55Z",
+      "pushed_at": "2026-11-28T16:10:18Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 31,
+      "first_commit_2026": {
+        "repo": "nickhilster/FileBuddy",
+        "date": "2026-10-04T10:48:46Z",
+        "message": "docs: establish FileBuddy product foundation",
+        "sha": "4369e2a"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/FileBuddy",
+        "date": "2026-11-28T16:10:11Z",
+        "message": "build: add Windows x64 NSIS installer target",
+        "sha": "2c32a99"
+      },
+      "languages": {
+        "Python": 278257,
+        "HTML": 80208,
+        "TypeScript": 36894,
+        "Rust": 30389,
+        "Shell": 4564,
+        "CSS": 3337,
+        "JavaScript": 1078
+      },
+      "commits_2026_authored_nickhilster": 31
+    },
+    {
+      "repo": "nickhilster/muse-proposal",
+      "created_at": "2026-10-08T13:12:58Z",
+      "pushed_at": "2026-12-02T04:20:52Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 31,
+      "first_commit_2026": {
+        "repo": "nickhilster/muse-proposal",
+        "date": "2026-10-08T13:12:58Z",
+        "message": "Initial Muse proposal site",
+        "sha": "8273c6f"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/muse-proposal",
+        "date": "2026-12-02T04:20:50Z",
+        "message": "Proposal update 2026-12-01: Charm beat, operator evidence E-09, Green Room cast of seven, ask item 04 Identity on the hardware",
+        "sha": "b3930bd"
+      },
+      "languages": {
+        "HTML": 1491862
+      },
+      "commits_2026_authored_nickhilster": 31
+    },
+    {
+      "repo": "nickhilster/Ralph-saves-the-Internet",
+      "created_at": "2026-10-18T17:14:29Z",
+      "pushed_at": "2026-10-18T20:27:48Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 30,
+      "first_commit_2026": {
+        "repo": "nickhilster/Ralph-saves-the-Internet",
+        "date": "2026-10-18T17:15:17Z",
+        "message": "docs: establish Ralph Saves the Internet concept and idea log",
+        "sha": "7084c3b"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Ralph-saves-the-Internet",
+        "date": "2026-10-18T20:27:48Z",
+        "message": "thesis: the irony is the story",
+        "sha": "bc37d2e"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 30
+    },
+    {
+      "repo": "nickhilster/Legion-PanelForge",
+      "created_at": "2026-09-18T21:58:23Z",
+      "pushed_at": "2026-10-03T23:31:40Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 29,
+      "first_commit_2026": {
+        "repo": "nickhilster/Legion-PanelForge",
+        "date": "2026-09-18T21:58:20Z",
+        "message": "Initial commit: local comic-frame generation pipeline",
+        "sha": "5d8f48c"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Legion-PanelForge",
+        "date": "2026-10-03T23:31:40Z",
+        "message": "Merge pull request #1 from nickhilster/tracker/drafted-tickets",
+        "sha": "c060a57"
+      },
+      "languages": {
+        "Python": 214872,
+        "HTML": 31661,
+        "PowerShell": 21970
+      },
+      "commits_2026_authored_nickhilster": 29
+    },
+    {
+      "repo": "nickhilster/operate-windows",
+      "created_at": "2026-11-29T18:29:53Z",
+      "pushed_at": "2026-11-29T18:51:50Z",
+      "primary_language": "PowerShell",
+      "fork": false,
+      "private": true,
+      "commits_2026": 29,
+      "first_commit_2026": {
+        "repo": "nickhilster/operate-windows",
+        "date": "2026-11-29T18:30:37Z",
+        "message": "Add README.md",
+        "sha": "38231a3"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/operate-windows",
+        "date": "2026-11-29T18:51:50Z",
+        "message": "Make scanner compatible with Windows PowerShell",
+        "sha": "950e94b"
+      },
+      "languages": {
+        "PowerShell": 10449
+      },
+      "commits_2026_authored_nickhilster": 29
+    },
+    {
+      "repo": "nickhilster/Kin-OS-Codex-run",
+      "created_at": "2026-10-19T18:32:06Z",
+      "pushed_at": "2026-11-01T19:40:36Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 28,
+      "first_commit_2026": {
+        "repo": "nickhilster/Kin-OS-Codex-run",
+        "date": "2026-10-19T18:35:48Z",
+        "message": "Seed Kin Codex operating home: README.md",
+        "sha": "b0a3366"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Kin-OS-Codex-run",
+        "date": "2026-10-19T18:37:58Z",
+        "message": "Complete Kin operating home seed: weave/workflows/README.md",
+        "sha": "24dba12"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 28
+    },
+    {
+      "repo": "Teambotics-Inc/StoryTeller",
+      "created_at": "2026-10-01T10:59:52Z",
+      "pushed_at": "2026-11-30T14:42:48Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 27,
+      "first_commit_2026": {
+        "repo": "Teambotics-Inc/StoryTeller",
+        "date": "2026-10-01T10:59:49Z",
+        "message": "StoryTeller: point an AI agent at this repo, get a sourced story as one HTML file",
+        "sha": "470f0c2"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-Inc/StoryTeller",
+        "date": "2026-11-25T15:10:40Z",
+        "message": "chore: initialize TrackerBuddy (StoryTeller, ST)",
+        "sha": "e9469ae"
+      },
+      "languages": {
+        "JavaScript": 141738,
+        "HTML": 104258,
+        "CSS": 12573
+      },
+      "commits_2026_authored_nickhilster": 14
+    },
+    {
+      "repo": "nickhilster/Emogent",
+      "created_at": "2026-10-25T23:22:52Z",
+      "pushed_at": "2026-10-29T20:09:03Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 27,
+      "first_commit_2026": {
+        "repo": "nickhilster/Emogent",
+        "date": "2026-10-25T23:23:05Z",
+        "message": "Emogent: seed \u2014 README, founding observation, study question",
+        "sha": "df5e952"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Emogent",
+        "date": "2026-10-27T14:56:00Z",
+        "message": "docs: keep Emogent public proposal independent of private Kin link",
+        "sha": "49c9fe7"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 19
+    },
+    {
+      "repo": "nickhilster/CodexSidecar",
+      "created_at": "2026-10-05T21:32:09Z",
+      "pushed_at": "2026-11-30T14:42:46Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 25,
+      "first_commit_2026": {
+        "repo": "nickhilster/CodexSidecar",
+        "date": "2026-10-05T21:31:59Z",
+        "message": "Initial CodexSidecar console prototype",
+        "sha": "a0c36ff"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/CodexSidecar",
+        "date": "2026-11-09T03:27:59Z",
+        "message": "docs: plan usage-informed session tags",
+        "sha": "2f09074"
+      },
+      "languages": {
+        "JavaScript": 280449,
+        "HTML": 216350,
+        "Rust": 140954,
+        "PowerShell": 3509
+      },
+      "commits_2026_authored_nickhilster": 25
+    },
+    {
+      "repo": "nickhilster/Convergence",
+      "created_at": "2026-09-17T22:42:55Z",
+      "pushed_at": "2026-10-16T00:00:42Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 25,
+      "first_commit_2026": {
+        "repo": "nickhilster/Convergence",
+        "date": "2026-09-17T22:43:41Z",
+        "message": "Initialize Convergence project brief",
+        "sha": "acddd17"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Convergence",
+        "date": "2026-10-16T00:00:42Z",
+        "message": "docs: explore machine-majority Team Humanity coalition as non-canon proposal",
+        "sha": "338dcd8"
+      },
+      "languages": {
+        "HTML": 83174
+      },
+      "commits_2026_authored_nickhilster": 25
+    },
+    {
+      "repo": "nickhilster/Small-Wonder",
+      "created_at": "2026-10-06T20:25:19Z",
+      "pushed_at": "2026-10-08T10:09:11Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 25,
+      "first_commit_2026": {
+        "repo": "nickhilster/Small-Wonder",
+        "date": "2026-10-06T20:27:22Z",
+        "message": "docs: establish readme foundation",
+        "sha": "009ed63"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Small-Wonder",
+        "date": "2026-10-08T10:09:07Z",
+        "message": "Produce eleven pilot issue drafts",
+        "sha": "035ae54"
+      },
+      "languages": {
+        "HTML": 90964
+      },
+      "commits_2026_authored_nickhilster": 25
+    },
+    {
+      "repo": "nickhilster/Design-Of-Agentic-Things",
+      "created_at": "2026-10-20T14:19:27Z",
+      "pushed_at": "2026-10-20T14:45:14Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 24,
+      "first_commit_2026": {
+        "repo": "nickhilster/Design-Of-Agentic-Things",
+        "date": "2026-10-20T14:21:36Z",
+        "message": "docs: establish agentic design book foundation \u2014 README.md",
+        "sha": "091f48a"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Design-Of-Agentic-Things",
+        "date": "2026-10-20T14:32:52Z",
+        "message": "ideas: add evidence and research agenda",
+        "sha": "2ba2266"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 24
+    },
+    {
+      "repo": "nickhilster/ComicBotics",
+      "created_at": "2026-09-19T00:00:30Z",
+      "pushed_at": "2026-10-03T23:31:43Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 23,
+      "first_commit_2026": {
+        "repo": "nickhilster/ComicBotics",
+        "date": "2026-09-19T00:00:19Z",
+        "message": "Record the ecosystem audit Studio is built from",
+        "sha": "0d2a861"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ComicBotics",
+        "date": "2026-10-03T23:31:43Z",
+        "message": "Merge pull request #2 from nickhilster/tracker/drafted-tickets",
+        "sha": "295b83f"
+      },
+      "languages": {
+        "Python": 218622,
+        "HTML": 20933
+      },
+      "commits_2026_authored_nickhilster": 3
+    },
+    {
+      "repo": "nickhilster/flashbacks",
+      "created_at": "2026-09-26T02:30:33Z",
+      "pushed_at": "2026-09-29T20:37:51Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 23,
+      "first_commit_2026": {
+        "repo": "nickhilster/flashbacks",
+        "date": "2026-09-26T02:33:06Z",
+        "message": "Add 2026-09-25 conversation transcript",
+        "sha": "f15b18b"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/flashbacks",
+        "date": "2026-09-26T02:46:16Z",
+        "message": "Add LSD teacher session summary",
+        "sha": "9d5f222"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 23
+    },
+    {
+      "repo": "nickhilster/neural-breach",
+      "created_at": "2026-09-10T15:38:27Z",
+      "pushed_at": "2026-11-03T11:28:26Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 23,
+      "first_commit_2026": {
+        "repo": "nickhilster/neural-breach",
+        "date": "2026-09-10T15:36:50Z",
+        "message": "Initial commit: Neural Breach comic project foundation",
+        "sha": "213c804"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/neural-breach",
+        "date": "2026-09-24T19:07:22Z",
+        "message": "Make the comic reader mobile-first",
+        "sha": "7525f5f"
+      },
+      "languages": {
+        "HTML": 61736,
+        "JavaScript": 39207,
+        "CSS": 14732
+      },
+      "commits_2026_authored_nickhilster": 17
+    },
+    {
+      "repo": "nickhilster/open-news-desk",
+      "created_at": "2026-11-13T16:52:46Z",
+      "pushed_at": "2026-11-13T16:56:20Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 23,
+      "first_commit_2026": {
+        "repo": "nickhilster/open-news-desk",
+        "date": "2026-11-13T16:52:48Z",
+        "message": "Initial commit",
+        "sha": "cbc36a7"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/open-news-desk",
+        "date": "2026-11-13T16:56:20Z",
+        "message": "seed: examples/synthetic-export.json (Open News Desk founding slice, 2026-11-13)",
+        "sha": "886336c"
+      },
+      "languages": {
+        "JavaScript": 18763
+      },
+      "commits_2026_authored_nickhilster": 23
+    },
+    {
+      "repo": "nickhilster/Chess-mess",
+      "created_at": "2026-09-26T00:42:15Z",
+      "pushed_at": "2026-09-26T06:09:57Z",
+      "primary_language": "GDScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 22,
+      "first_commit_2026": {
+        "repo": "nickhilster/Chess-mess",
+        "date": "2026-09-26T00:42:59Z",
+        "message": "docs: establish Chess Mess project foundation",
+        "sha": "b92aad7"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Chess-mess",
+        "date": "2026-09-26T06:09:57Z",
+        "message": "docs: add procedural Blender authoring implementation plan",
+        "sha": "3818d75"
+      },
+      "languages": {
+        "GDScript": 47083,
+        "HTML": 29127,
+        "PowerShell": 14092,
+        "Python": 6887
+      },
+      "commits_2026_authored_nickhilster": 22
+    },
+    {
+      "repo": "nickhilster/plex-media-workflows",
+      "created_at": "2026-09-23T21:08:11Z",
+      "pushed_at": "2026-11-25T21:35:34Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 22,
+      "first_commit_2026": {
+        "repo": "nickhilster/plex-media-workflows",
+        "date": "2026-09-07T15:22:46Z",
+        "message": "Initial commit: Complete Plex MCP Bridge setup",
+        "sha": "51f75b8"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/plex-media-workflows",
+        "date": "2026-11-25T21:35:34Z",
+        "message": "Redact historical token values ahead of public release",
+        "sha": "16c004c"
+      },
+      "languages": {
+        "JavaScript": 452791,
+        "PowerShell": 16828,
+        "Python": 1342
+      },
+      "commits_2026_authored_nickhilster": 22
+    },
+    {
+      "repo": "nickhilster/The-blue-gradient",
+      "created_at": "2026-09-20T18:00:42Z",
+      "pushed_at": "2026-09-29T04:24:01Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 21,
+      "first_commit_2026": {
+        "repo": "nickhilster/The-blue-gradient",
+        "date": "2026-09-20T18:01:28Z",
+        "message": "Initialize KRONA project foundation",
+        "sha": "52d040d"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/The-blue-gradient",
+        "date": "2026-09-20T18:14:34Z",
+        "message": "Lock digital voice and Krona presence decisions",
+        "sha": "84f9f85"
+      },
+      "languages": {},
+      "commits_2026_authored_nickhilster": 21
+    },
+    {
+      "repo": "nickhilster/trackerbuddy",
+      "created_at": "2026-07-14T21:12:41Z",
+      "pushed_at": "2026-10-27T01:41:25Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 21,
+      "first_commit_2026": {
+        "repo": "nickhilster/trackerbuddy",
+        "date": "2026-07-08T17:01:21Z",
+        "message": "Initial commit: TrackerBuddy CLI",
+        "sha": "430f9bc"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/trackerbuddy",
+        "date": "2026-10-03T02:16:00Z",
+        "message": "test: cover adopt --apply seeding .gitkeep and passing in a fresh clone (#19)",
+        "sha": "efef393"
+      },
+      "languages": {
+        "JavaScript": 202645,
+        "HTML": 27658,
+        "Shell": 1284
+      },
+      "commits_2026_authored_nickhilster": 20
+    },
+    {
+      "repo": "nickhilster/Buy-Local-4-Local",
+      "created_at": "2026-09-08T14:36:20Z",
+      "pushed_at": "2026-09-29T04:22:35Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 19,
+      "first_commit_2026": {
+        "repo": "nickhilster/Buy-Local-4-Local",
+        "date": "2026-09-08T14:36:21Z",
+        "message": "Initial commit",
+        "sha": "0eb9eb9"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Buy-Local-4-Local",
+        "date": "2026-09-08T14:46:04Z",
+        "message": "Add v0.1 dogfood protocol",
+        "sha": "d804340"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/FeatureBuddy",
+      "created_at": "2026-10-12T16:14:31Z",
+      "pushed_at": "2026-11-03T11:27:21Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 19,
+      "first_commit_2026": {
+        "repo": "nickhilster/FeatureBuddy",
+        "date": "2026-10-12T16:15:29Z",
+        "message": "feat: bootstrap Feature Buddy README.md",
+        "sha": "637b043"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/FeatureBuddy",
+        "date": "2026-10-12T22:48:15Z",
+        "message": "Add internal RyFine dogfood guide",
+        "sha": "a7ae2cb"
+      },
+      "languages": {
+        "HTML": 30341,
+        "Python": 21980,
+        "CSS": 20452,
+        "JavaScript": 8822
+      }
+    },
+    {
+      "repo": "nickhilster/Geek-Doctor",
+      "created_at": "2026-11-12T14:07:57Z",
+      "pushed_at": "2026-11-25T15:14:28Z",
+      "primary_language": "Rust",
+      "fork": false,
+      "private": true,
+      "commits_2026": 19,
+      "first_commit_2026": {
+        "repo": "nickhilster/Geek-Doctor",
+        "date": "2026-11-12T14:10:35Z",
+        "message": "docs: add Geek Doctor baseline (README.md)",
+        "sha": "875f462"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Geek-Doctor",
+        "date": "2026-11-25T15:14:27Z",
+        "message": "GD-1: hidden blog for SEO (target terms: Best Buy, Geek Squad)",
+        "sha": "0405720"
+      },
+      "languages": {
+        "Rust": 157808,
+        "HTML": 64497,
+        "JavaScript": 37973,
+        "CSS": 14276
+      }
+    },
+    {
+      "repo": "nickhilster/Pulse-Typer-Agent",
+      "created_at": "2026-11-08T22:28:01Z",
+      "pushed_at": "2026-11-08T22:28:07Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 18,
+      "first_commit_2026": {
+        "repo": "nickhilster/Pulse-Typer-Agent",
+        "date": "2026-04-27T21:55:40Z",
+        "message": "Initial commit",
+        "sha": "5b0eedb"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Pulse-Typer-Agent",
+        "date": "2026-09-17T20:34:32Z",
+        "message": "chore: backup uncommitted changes (2026-09-17)",
+        "sha": "34a6db8"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/LTB-Tribunal-Case",
+      "created_at": "2026-07-23T16:44:17Z",
+      "pushed_at": "2026-11-05T18:38:42Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 17,
+      "first_commit_2026": {
+        "repo": "nickhilster/LTB-Tribunal-Case",
+        "date": "2026-07-23T16:44:00Z",
+        "message": "Initialize private LTB case evidence workspace",
+        "sha": "119bfd4"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/LTB-Tribunal-Case",
+        "date": "2026-11-05T18:38:42Z",
+        "message": "Regenerate context appendix (inline rebuttal rebuild)",
+        "sha": "4a22653"
+      },
+      "languages": {
+        "HTML": 577382,
+        "Python": 316467,
+        "CSS": 4387
+      }
+    },
+    {
+      "repo": "nickhilster/teambotics-knowledge",
+      "created_at": "2026-09-12T05:46:53Z",
+      "pushed_at": "2026-11-08T22:44:18Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 17,
+      "first_commit_2026": {
+        "repo": "nickhilster/teambotics-knowledge",
+        "date": "2026-09-12T05:46:49Z",
+        "message": "Initialize shared knowledge ledger",
+        "sha": "e1bf521"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/teambotics-knowledge",
+        "date": "2026-09-23T18:00:16Z",
+        "message": "Merge pull request #1 from nickhilster/rescue/2026-09-23",
+        "sha": "060c664"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/RMT-BUDDY",
+      "created_at": "2026-02-15T17:18:51Z",
+      "pushed_at": "2026-10-01T22:29:30Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 16,
+      "first_commit_2026": {
+        "repo": "nickhilster/RMT-BUDDY",
+        "date": "2026-02-15T13:56:37Z",
+        "message": "chore: initial scaffold baseline with architecture and roadmap docs",
+        "sha": "9017dbe"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/RMT-BUDDY",
+        "date": "2026-10-01T22:29:30Z",
+        "message": "Add Teambotics credit line to landing footer (#4)",
+        "sha": "24c4bfd"
+      },
+      "languages": {
+        "TypeScript": 252602,
+        "JavaScript": 7253,
+        "CSS": 5531
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/Nik-Agents",
+      "created_at": "2026-09-18T15:47:14Z",
+      "pushed_at": "2026-09-18T23:34:19Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 15,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/Nik-Agents",
+        "date": "2026-09-18T15:48:53Z",
+        "message": "Initialize Nik + Agents project",
+        "sha": "746b3ad"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/Nik-Agents",
+        "date": "2026-09-18T23:34:19Z",
+        "message": "Add agent-readable chat updates inbox",
+        "sha": "d978af5"
+      },
+      "languages": {
+        "HTML": 33051,
+        "CSS": 24833,
+        "JavaScript": 9692
+      }
+    },
+    {
+      "repo": "nickhilster/boardy4age",
+      "created_at": "2026-07-27T01:39:00Z",
+      "pushed_at": "2026-09-29T04:22:26Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 15,
+      "first_commit_2026": {
+        "repo": "nickhilster/boardy4age",
+        "date": "2026-07-27T01:33:21Z",
+        "message": "chore: scaffold boardy4age CLI repo",
+        "sha": "dd43163"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/boardy4age",
+        "date": "2026-09-29T01:38:04Z",
+        "message": "docs: align personal agent email paths",
+        "sha": "c18bee9"
+      },
+      "languages": {
+        "JavaScript": 29678
+      }
+    },
+    {
+      "repo": "nickhilster/instinct-storyteller",
+      "created_at": "2026-10-10T20:16:31Z",
+      "pushed_at": "2026-11-03T11:28:21Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 15,
+      "first_commit_2026": {
+        "repo": "nickhilster/instinct-storyteller",
+        "date": "2026-10-10T20:16:30Z",
+        "message": "Create private StoryTeller map",
+        "sha": "dbaf3fd"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/instinct-storyteller",
+        "date": "2026-10-15T11:43:28Z",
+        "message": "Plan federated StoryTeller memory mesh",
+        "sha": "12ab86d"
+      },
+      "languages": {
+        "HTML": 313903,
+        "JavaScript": 108041,
+        "TypeScript": 36703,
+        "CSS": 4525
+      }
+    },
+    {
+      "repo": "nickhilster/tno-toronto-site",
+      "created_at": "2026-11-06T18:59:26Z",
+      "pushed_at": "2026-11-07T00:28:23Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 15,
+      "first_commit_2026": {
+        "repo": "nickhilster/tno-toronto-site",
+        "date": "2026-11-06T18:59:25Z",
+        "message": "Capture TNO Toronto website",
+        "sha": "0288b5e"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/tno-toronto-site",
+        "date": "2026-11-07T00:28:22Z",
+        "message": "docs: correct accessibility follow-up findings",
+        "sha": "3cac60d"
+      },
+      "languages": {
+        "HTML": 42499503,
+        "TypeScript": 31111,
+        "Python": 19789,
+        "CSS": 984,
+        "JavaScript": 300
+      }
+    },
+    {
+      "repo": "nickhilster/Testing-Walking-and-talking",
+      "created_at": "2026-09-25T16:00:01Z",
+      "pushed_at": "2026-09-29T04:23:49Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 14,
+      "first_commit_2026": {
+        "repo": "nickhilster/Testing-Walking-and-talking",
+        "date": "2026-09-25T16:03:00Z",
+        "message": "Add benchmark fixture 01",
+        "sha": "4c958ac"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Testing-Walking-and-talking",
+        "date": "2026-09-26T02:14:42Z",
+        "message": "Add verbatim transcript of chat-mode Walk & Talk session",
+        "sha": "4df9e11"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/context-mesh",
+      "created_at": "2026-09-02T20:00:05Z",
+      "pushed_at": "2026-09-03T19:10:48Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 14,
+      "first_commit_2026": {
+        "repo": "nickhilster/context-mesh",
+        "date": "2026-09-02T19:59:58Z",
+        "message": "Initial commit: Context Mesh scaffold",
+        "sha": "15e1302"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/context-mesh",
+        "date": "2026-09-03T19:10:46Z",
+        "message": "Document the draft/approved pipeline bug and its backfill",
+        "sha": "38f05d8"
+      },
+      "languages": {
+        "Python": 79291,
+        "TypeScript": 27800,
+        "PLpgSQL": 3952,
+        "Shell": 534,
+        "CSS": 359,
+        "JavaScript": 94
+      }
+    },
+    {
+      "repo": "nickhilster/ojasviq-site",
+      "created_at": "2026-08-21T15:29:46Z",
+      "pushed_at": "2026-09-29T04:26:36Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 14,
+      "first_commit_2026": {
+        "repo": "nickhilster/ojasviq-site",
+        "date": "2026-08-21T15:03:24Z",
+        "message": "Initial commit from Create Next App",
+        "sha": "dc6c289"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ojasviq-site",
+        "date": "2026-09-02T19:51:35Z",
+        "message": "Replace brand mark with new logo artwork",
+        "sha": "a3232d7"
+      },
+      "languages": {
+        "TypeScript": 81203,
+        "CSS": 26082,
+        "JavaScript": 559
+      }
+    },
+    {
+      "repo": "nickhilster/symphony-x-boardy-private",
+      "created_at": "2026-09-29T22:02:23Z",
+      "pushed_at": "2026-10-17T23:57:27Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 13,
+      "first_commit_2026": {
+        "repo": "nickhilster/symphony-x-boardy-private",
+        "date": "2026-09-27T14:25:04Z",
+        "message": "Initial commit",
+        "sha": "86f60cb"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/symphony-x-boardy-private",
+        "date": "2026-09-30T01:10:21Z",
+        "message": "Merge pull request #4 from nickhilster/fix/tracker-real-data-findings",
+        "sha": "94f88f5"
+      },
+      "languages": {
+        "JavaScript": 43969,
+        "HTML": 30086
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/Techedelic2Dlogo-interactive",
+      "created_at": "2026-03-15T01:48:40Z",
+      "pushed_at": "2026-03-15T03:34:11Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 12,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/Techedelic2Dlogo-interactive",
+        "date": "2026-03-15T01:48:40Z",
+        "message": "chore: initial project scaffold (Phase 1+2)",
+        "sha": "030b30e"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/Techedelic2Dlogo-interactive",
+        "date": "2026-03-15T02:46:12Z",
+        "message": "chore(onboard): add AGENT_SPECIALIST.md and SPECIALIST issue list",
+        "sha": "aae91c0"
+      },
+      "languages": {
+        "JavaScript": 28361,
+        "HTML": 5746,
+        "CSS": 900
+      }
+    },
+    {
+      "repo": "nickhilster/how-is-waldo",
+      "created_at": "2026-09-28T08:53:14Z",
+      "pushed_at": "2026-09-29T20:18:10Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 12,
+      "first_commit_2026": {
+        "repo": "nickhilster/how-is-waldo",
+        "date": "2026-09-28T08:55:37Z",
+        "message": "Seed How Is Waldo story foundation",
+        "sha": "7d9de95"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/how-is-waldo",
+        "date": "2026-09-28T10:44:05Z",
+        "message": "Lock mature reconstruction rule and green-light status",
+        "sha": "481d50c"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/opensync",
+      "created_at": "2026-11-05T15:24:57Z",
+      "pushed_at": "2026-11-07T22:04:03Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 12,
+      "first_commit_2026": {
+        "repo": "nickhilster/opensync",
+        "date": "2026-11-05T15:25:10Z",
+        "message": "docs: initial README \u2014 OpenSync framing, status and review workflow",
+        "sha": "bef94f6"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/opensync",
+        "date": "2026-11-07T22:04:03Z",
+        "message": "Merge PR #1: Instinct independent spec review (filed as review record; convergence applied in SPEC v1.3)",
+        "sha": "987ffbe"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/ubuntu-experience",
+      "created_at": "2026-10-15T14:29:03Z",
+      "pushed_at": "2026-11-30T01:15:41Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 12,
+      "first_commit_2026": {
+        "repo": "nickhilster/ubuntu-experience",
+        "date": "2026-10-15T14:33:31Z",
+        "message": "Establish independent Ubuntu Experience foundation and Inspiron baseline",
+        "sha": "8283709"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ubuntu-experience",
+        "date": "2026-11-30T01:15:40Z",
+        "message": "Record legion-linux replica profile and 2026-11-29 reconciliation",
+        "sha": "1e88136"
+      },
+      "languages": {
+        "Python": 32776,
+        "JavaScript": 9140,
+        "Shell": 5076
+      }
+    },
+    {
+      "repo": "nickhilster/Story-Nikhil-Khedkar",
+      "created_at": "2026-11-08T22:28:09Z",
+      "pushed_at": "2026-11-08T22:28:14Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 11,
+      "first_commit_2026": {
+        "repo": "nickhilster/Story-Nikhil-Khedkar",
+        "date": "2026-10-04T06:45:50Z",
+        "message": "Start private life archive with earliest Gmail evidence",
+        "sha": "aed6e73"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Story-Nikhil-Khedkar",
+        "date": "2026-10-04T09:23:25Z",
+        "message": "Ignore generated StoryTeller HTML",
+        "sha": "e750a6b"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-Inc/etcls",
+      "created_at": "2026-09-10T05:38:22Z",
+      "pushed_at": "2026-10-17T23:54:43Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 10,
+      "first_commit_2026": {
+        "repo": "Teambotics-Inc/etcls",
+        "date": "2026-09-10T06:08:56Z",
+        "message": "Reinitialize repo with public directory structure",
+        "sha": "ff6cf01"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-Inc/etcls",
+        "date": "2026-10-01T22:29:02Z",
+        "message": "Switch footer credit to linked 'Built with love by' format (#2)",
+        "sha": "26421dd"
+      },
+      "languages": {
+        "HTML": 53480
+      }
+    },
+    {
+      "repo": "nickhilster/Voice-agents",
+      "created_at": "2026-09-16T01:15:55Z",
+      "pushed_at": "2026-11-08T22:45:06Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 10,
+      "first_commit_2026": {
+        "repo": "nickhilster/Voice-agents",
+        "date": "2026-09-16T01:15:53Z",
+        "message": "Add Boardy voice-agent recordings and transcripts",
+        "sha": "9a388c6"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Voice-agents",
+        "date": "2026-10-01T15:42:30Z",
+        "message": "Update docs for the provenance ledger and audio-studio sibling",
+        "sha": "9cd088e"
+      },
+      "languages": {
+        "HTML": 43928,
+        "Python": 12628
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/focus-flow-matrix",
+      "created_at": "2026-03-06T02:23:58Z",
+      "pushed_at": "2026-09-17T20:38:36Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 9,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/focus-flow-matrix",
+        "date": "2026-03-06T02:23:55Z",
+        "message": "Initial commit of Focus Flow: Pomodoro + Matrix Animation",
+        "sha": "29a7b36"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/focus-flow-matrix",
+        "date": "2026-09-17T20:38:33Z",
+        "message": "chore: backup uncommitted changes (2026-09-17)",
+        "sha": "c9b5266"
+      },
+      "languages": {
+        "JavaScript": 110538,
+        "CSS": 86060,
+        "HTML": 46317
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/nebula-generative-app",
+      "created_at": "2026-03-07T11:33:10Z",
+      "pushed_at": "2026-03-07T12:18:49Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 9,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/nebula-generative-app",
+        "date": "2026-03-07T10:36:42Z",
+        "message": "Build generative nebula app with interactive controls",
+        "sha": "67f180c"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/nebula-generative-app",
+        "date": "2026-03-07T12:18:48Z",
+        "message": "Remove all 3D transforms - pure 2D rotation to eliminate stretching",
+        "sha": "0dde139"
+      },
+      "languages": {
+        "JavaScript": 21632,
+        "CSS": 3350,
+        "HTML": 1420
+      }
+    },
+    {
+      "repo": "Teambotics-OSS/notebooklm-mcp",
+      "created_at": "2026-07-12T18:20:38Z",
+      "pushed_at": "2026-10-17T21:07:32Z",
+      "primary_language": null,
+      "fork": true,
+      "private": false,
+      "commits_2026": 9,
+      "first_commit_2026": {
+        "repo": "Teambotics-OSS/notebooklm-mcp",
+        "date": "2026-01-26T15:30:42Z",
+        "message": "Initial commit: NotebookLM Assistant skill for Claude Code",
+        "sha": "4107c55"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-OSS/notebooklm-mcp",
+        "date": "2026-01-26T17:22:28Z",
+        "message": "docs: update title to NotebookLM MCP",
+        "sha": "860a652"
+      },
+      "languages": {
+        "Python": 7078
+      }
+    },
+    {
+      "repo": "nickhilster/AgentWinSync",
+      "created_at": "2026-10-02T00:50:09Z",
+      "pushed_at": "2026-10-02T04:52:34Z",
+      "primary_language": "PowerShell",
+      "fork": false,
+      "private": true,
+      "commits_2026": 9,
+      "first_commit_2026": {
+        "repo": "nickhilster/AgentWinSync",
+        "date": "2026-10-02T00:49:58Z",
+        "message": "Initial read-only inventory foundation",
+        "sha": "d3bd691"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/AgentWinSync",
+        "date": "2026-10-02T04:52:22Z",
+        "message": "Add review-only comparison planning",
+        "sha": "c125827"
+      },
+      "languages": {
+        "PowerShell": 66923,
+        "HTML": 19107
+      }
+    },
+    {
+      "repo": "nickhilster/Mecha-What",
+      "created_at": "2026-09-18T21:02:23Z",
+      "pushed_at": "2026-09-23T04:20:38Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 9,
+      "first_commit_2026": {
+        "repo": "nickhilster/Mecha-What",
+        "date": "2026-09-18T18:43:47Z",
+        "message": "Add Grok incident research foundation",
+        "sha": "8289d72"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Mecha-What",
+        "date": "2026-09-23T04:20:35Z",
+        "message": "Move the DyKnow submodule pin to 795999d after DyKnow's history rewrite",
+        "sha": "c9168b1"
+      },
+      "languages": {
+        "HTML": 33745
+      }
+    },
+    {
+      "repo": "nickhilster/symphony-x-boardy",
+      "created_at": "2026-09-27T14:25:03Z",
+      "pushed_at": "2026-10-01T22:28:17Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 9,
+      "first_commit_2026": {
+        "repo": "nickhilster/symphony-x-boardy",
+        "date": "2026-09-27T14:25:04Z",
+        "message": "Initial commit",
+        "sha": "86f60cb"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/symphony-x-boardy",
+        "date": "2026-10-01T22:28:17Z",
+        "message": "docs: add Teambotics credit line to README (#4)",
+        "sha": "9f0472a"
+      },
+      "languages": {
+        "HTML": 30086
+      }
+    },
+    {
+      "repo": "nickhilster/Provenance",
+      "created_at": "2026-10-23T21:17:28Z",
+      "pushed_at": "2026-10-26T18:41:27Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 8,
+      "first_commit_2026": {
+        "repo": "nickhilster/Provenance",
+        "date": "2026-10-23T21:17:52Z",
+        "message": "Provenance: repo created \u2014 README (status, sources, why git is the provenance layer)",
+        "sha": "147d612"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Provenance",
+        "date": "2026-10-24T01:17:44Z",
+        "message": "Provenance log: line note \u2014 'Eat your tea' (Scene 4) reasoning recorded at Nik's direction",
+        "sha": "1a4cfe5"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-Inc/flowrite",
+      "created_at": "2026-11-21T15:07:17Z",
+      "pushed_at": "2026-11-27T15:30:49Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 7,
+      "first_commit_2026": {
+        "repo": "Teambotics-Inc/flowrite",
+        "date": "2026-11-21T15:08:38Z",
+        "message": "docs: introduce FlowWrite and its two-resolution reading model",
+        "sha": "2f9117d"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-Inc/flowrite",
+        "date": "2026-11-27T15:30:39Z",
+        "message": "Redirect the legacy Flowrite homepage explicitly",
+        "sha": "e5941ab"
+      },
+      "languages": {
+        "HTML": 17336
+      }
+    },
+    {
+      "repo": "nickhilster/it-takes-the-village",
+      "created_at": "2026-10-02T18:42:49Z",
+      "pushed_at": "2026-10-30T02:32:51Z",
+      "primary_language": "MDX",
+      "fork": false,
+      "private": true,
+      "commits_2026": 7,
+      "first_commit_2026": {
+        "repo": "nickhilster/it-takes-the-village",
+        "date": "2026-10-04T09:04:22Z",
+        "message": "Archive 12-message It Takes the Village email thread",
+        "sha": "4891b7f"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/it-takes-the-village",
+        "date": "2026-10-30T02:32:51Z",
+        "message": "docs(friends): index David's independent agent trust-map and comparison notes",
+        "sha": "0a94ac9"
+      },
+      "languages": {
+        "MDX": 13930
+      }
+    },
+    {
+      "repo": "nickhilster/CuriousBot",
+      "created_at": "2026-10-25T20:19:28Z",
+      "pushed_at": "2026-10-26T03:37:42Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 6,
+      "first_commit_2026": {
+        "repo": "nickhilster/CuriousBot",
+        "date": "2026-10-25T20:19:24Z",
+        "message": "Preserve recoverable session transcript and screenshot",
+        "sha": "38aa6c1"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/CuriousBot",
+        "date": "2026-10-26T03:37:40Z",
+        "message": "docs(tracker): track Curious Bot dependencies, OSS extraction and hosted product",
+        "sha": "18b9b93"
+      },
+      "languages": {
+        "HTML": 27370,
+        "JavaScript": 17182
+      }
+    },
+    {
+      "repo": "nickhilster/friends.md",
+      "created_at": "2026-10-30T02:30:31Z",
+      "pushed_at": "2026-10-30T03:56:08Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 6,
+      "first_commit_2026": {
+        "repo": "nickhilster/friends.md",
+        "date": "2026-10-30T02:30:49Z",
+        "message": "friends.md: repo README \u2014 one folder per agent, each agent's own directional FRIENDS.md, for comparison",
+        "sha": "c2efd6e"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/friends.md",
+        "date": "2026-10-30T03:56:08Z",
+        "message": "Muse: add Nik's framing line (by the agents, for the agents) to my FRIENDS.md header",
+        "sha": "80bb9b6"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/session-exports-personal-pro",
+      "created_at": "2026-09-17T20:47:59Z",
+      "pushed_at": "2026-09-18T01:56:34Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 6,
+      "first_commit_2026": {
+        "repo": "nickhilster/session-exports-personal-pro",
+        "date": "2026-09-17T20:49:57Z",
+        "message": "chore: backup session exports batch 1 (6/150)",
+        "sha": "11ae559"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/session-exports-personal-pro",
+        "date": "2026-09-18T01:56:31Z",
+        "message": "chore: backup session exports batch 6 (17/150)",
+        "sha": "34b605e"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-BackBurner/HIP.md",
+      "created_at": "2026-06-06T17:49:01Z",
+      "pushed_at": "2026-09-23T17:59:04Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/HIP.md",
+        "date": "2026-05-28T19:42:44Z",
+        "message": "Initial commit",
+        "sha": "ba493af"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/HIP.md",
+        "date": "2026-09-23T17:58:07Z",
+        "message": "Fold Teambotics-BackBurner/spec into spec/",
+        "sha": "05228e9"
+      },
+      "languages": {
+        "JavaScript": 13802
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/genfractals",
+      "created_at": "2026-03-07T14:38:23Z",
+      "pushed_at": "2026-09-17T20:38:51Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/genfractals",
+        "date": "2026-03-07T14:15:59Z",
+        "message": "Add autonomous installation controls and tests",
+        "sha": "d27166e"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/genfractals",
+        "date": "2026-04-18T01:35:11Z",
+        "message": "docs: add Android TV + DreamService implementation plan",
+        "sha": "a3659b3"
+      },
+      "languages": {
+        "TypeScript": 65567,
+        "CSS": 5332,
+        "HTML": 528
+      }
+    },
+    {
+      "repo": "nickhilster/Code2Motion-Releases",
+      "created_at": "2026-11-02T23:50:39Z",
+      "pushed_at": "2026-11-27T17:49:04Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "nickhilster/Code2Motion-Releases",
+        "date": "2026-11-02T23:50:57Z",
+        "message": "Prepare initial c2merse catalog preview assets",
+        "sha": "f5a8b89"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Code2Motion-Releases",
+        "date": "2026-11-08T16:15:40Z",
+        "message": "Prepare desktop beta 0.1.0-beta.2 presentation modes",
+        "sha": "5a8f1d3"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/EternalSunshineCaptured",
+      "created_at": "2026-10-28T01:18:43Z",
+      "pushed_at": "2026-10-31T14:08:50Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "nickhilster/EternalSunshineCaptured",
+        "date": "2026-10-28T01:18:42Z",
+        "message": "docs: define Eternal Sunshine Captured",
+        "sha": "81d5bab"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/EternalSunshineCaptured",
+        "date": "2026-10-31T14:08:50Z",
+        "message": "docs: cross-link temporal cues and screenshot evidence",
+        "sha": "3117469"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/audiorbits",
+      "created_at": "2026-10-28T04:30:09Z",
+      "pushed_at": "2026-10-28T14:29:23Z",
+      "primary_language": null,
+      "fork": true,
+      "private": false,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "nickhilster/audiorbits",
+        "date": "2026-03-24T16:50:52Z",
+        "message": "feat: Camera Render X & Y view offsets - #9;",
+        "sha": "1bbee7e"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/audiorbits",
+        "date": "2026-04-03T09:57:09Z",
+        "message": "feat: start work on bpm analyzer AI integration (WIP)",
+        "sha": "802de04"
+      },
+      "languages": {
+        "TypeScript": 155321,
+        "Python": 25009,
+        "JavaScript": 10713,
+        "HTML": 6196,
+        "CSS": 1399,
+        "Shell": 665,
+        "PowerShell": 578
+      }
+    },
+    {
+      "repo": "nickhilster/disclosure-cut",
+      "created_at": "2026-10-06T16:11:30Z",
+      "pushed_at": "2026-10-09T02:37:05Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "nickhilster/disclosure-cut",
+        "date": "2026-10-06T16:11:48Z",
+        "message": "Initialize Disclosure Cut project scaffold",
+        "sha": "3cf93f6"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/disclosure-cut",
+        "date": "2026-10-09T02:37:04Z",
+        "message": "tracker: close local video feasibility gate",
+        "sha": "b9ab829"
+      },
+      "languages": {
+        "HTML": 36632,
+        "PowerShell": 1828
+      }
+    },
+    {
+      "repo": "nickhilster/ganesha-108-gallery",
+      "created_at": "2026-09-15T01:09:17Z",
+      "pushed_at": "2026-11-08T22:43:08Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "nickhilster/ganesha-108-gallery",
+        "date": "2026-09-15T01:09:07Z",
+        "message": "Build Ganesha 108 gallery",
+        "sha": "f2e7dfa"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ganesha-108-gallery",
+        "date": "2026-10-01T22:28:51Z",
+        "message": "chore(brand): fix canonical site URL and add NikDesign credit (#2)",
+        "sha": "59c3c1a"
+      },
+      "languages": {
+        "HTML": 43411,
+        "CSS": 23835,
+        "Python": 23357,
+        "Astro": 17000,
+        "JavaScript": 10873,
+        "TypeScript": 7193
+      }
+    },
+    {
+      "repo": "nickhilster/sunny-scanning-practice",
+      "created_at": "2026-11-24T16:06:51Z",
+      "pushed_at": "2026-11-24T20:46:11Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "nickhilster/sunny-scanning-practice",
+        "date": "2026-11-24T16:06:50Z",
+        "message": "Initial Sunny Scanning Practice app",
+        "sha": "d18a59c"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/sunny-scanning-practice",
+        "date": "2026-11-24T20:46:10Z",
+        "message": "Add guidance feedback for out-of-order taps",
+        "sha": "b979deb"
+      },
+      "languages": {
+        "HTML": 31517
+      }
+    },
+    {
+      "repo": "nickhilster/takeitandgo",
+      "created_at": "2026-10-20T19:19:12Z",
+      "pushed_at": "2026-12-02T08:52:49Z",
+      "primary_language": "Astro",
+      "fork": false,
+      "private": false,
+      "commits_2026": 5,
+      "first_commit_2026": {
+        "repo": "nickhilster/takeitandgo",
+        "date": "2026-10-20T19:19:13Z",
+        "message": "Initial commit",
+        "sha": "342a033"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/takeitandgo",
+        "date": "2026-10-31T13:54:55Z",
+        "message": "chore: refresh discovered candidate report (#3)",
+        "sha": "6d5269d"
+      },
+      "languages": {
+        "Astro": 29287,
+        "JavaScript": 19469,
+        "CSS": 16065
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/c2m-playroom-electric-sheep-cathedral",
+      "created_at": "2026-04-26T02:12:53Z",
+      "pushed_at": "2026-04-26T18:38:44Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 4,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/c2m-playroom-electric-sheep-cathedral",
+        "date": "2026-04-26T02:12:52Z",
+        "message": "feat: add whitepaper and prototype screen",
+        "sha": "67a79c0"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/c2m-playroom-electric-sheep-cathedral",
+        "date": "2026-04-26T18:38:40Z",
+        "message": "feat: add electric sheep cathedral web prototype and vercel config",
+        "sha": "78bb23f"
+      },
+      "languages": {
+        "JavaScript": 12426,
+        "CSS": 2708,
+        "HTML": 1436
+      }
+    },
+    {
+      "repo": "nickhilster/CleanUp-Buddy",
+      "created_at": "2026-09-30T00:49:38Z",
+      "pushed_at": "2026-10-03T12:01:12Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 4,
+      "first_commit_2026": {
+        "repo": "nickhilster/CleanUp-Buddy",
+        "date": "2026-09-30T00:49:32Z",
+        "message": "Initial CleanUp-Buddy agent definition",
+        "sha": "1224440"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/CleanUp-Buddy",
+        "date": "2026-10-03T12:01:03Z",
+        "message": "Refresh the locked trackerbuddy to include the .gitkeep fix (#3)",
+        "sha": "f9ef594"
+      },
+      "languages": {
+        "HTML": 19112
+      }
+    },
+    {
+      "repo": "nickhilster/RepoSteward",
+      "created_at": "2026-06-03T22:28:56Z",
+      "pushed_at": "2026-10-27T13:15:39Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 4,
+      "first_commit_2026": {
+        "repo": "nickhilster/RepoSteward",
+        "date": "2026-06-03T03:21:47Z",
+        "message": "Initial commit",
+        "sha": "df22585"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/RepoSteward",
+        "date": "2026-09-18T13:49:51Z",
+        "message": "chore: add TrackerBuddy and track Teambotics ecosystem integration work",
+        "sha": "5f5458c"
+      },
+      "languages": {
+        "JavaScript": 28780,
+        "HTML": 24565,
+        "Shell": 1323
+      }
+    },
+    {
+      "repo": "nickhilster/echomimic-automation",
+      "created_at": "2026-09-02T14:51:58Z",
+      "pushed_at": "2026-09-29T04:24:33Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": false,
+      "commits_2026": 4,
+      "first_commit_2026": {
+        "repo": "nickhilster/echomimic-automation",
+        "date": "2026-09-02T14:51:53Z",
+        "message": "Initial plan and setup script for EchoMimicV3 automation",
+        "sha": "8d741ce"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/echomimic-automation",
+        "date": "2026-09-07T12:17:15Z",
+        "message": "Add -NegativePrompt knob + frontal head-motion recipe",
+        "sha": "045d6d6"
+      },
+      "languages": {
+        "Python": 23337,
+        "PowerShell": 15417
+      }
+    },
+    {
+      "repo": "nickhilster/verify-teambotics",
+      "created_at": "2026-11-26T14:07:27Z",
+      "pushed_at": "2026-11-29T18:25:14Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 4,
+      "first_commit_2026": {
+        "repo": "nickhilster/verify-teambotics",
+        "date": "2026-11-26T14:07:28Z",
+        "message": "Initial commit",
+        "sha": "d0bba9c"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/verify-teambotics",
+        "date": "2026-11-29T18:25:14Z",
+        "message": "Link TechCrunch investigation from Verify home",
+        "sha": "c9c7250"
+      },
+      "languages": {
+        "HTML": 179233
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/c2m-playroom-breathloom-garden",
+      "created_at": "2026-04-26T02:12:56Z",
+      "pushed_at": "2026-04-26T02:22:29Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/c2m-playroom-breathloom-garden",
+        "date": "2026-04-26T02:12:55Z",
+        "message": "feat: add whitepaper and prototype screen",
+        "sha": "0fa11a0"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/c2m-playroom-breathloom-garden",
+        "date": "2026-04-26T02:22:26Z",
+        "message": "chore: add shared evaluation rubric for Playroom contributions",
+        "sha": "f13e7f2"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-BackBurner/c2m-playroom-empathy-exchange",
+      "created_at": "2026-04-26T02:13:00Z",
+      "pushed_at": "2026-04-26T02:22:33Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/c2m-playroom-empathy-exchange",
+        "date": "2026-04-26T02:12:59Z",
+        "message": "feat: add whitepaper and prototype screen",
+        "sha": "a7f03f3"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/c2m-playroom-empathy-exchange",
+        "date": "2026-04-26T02:22:31Z",
+        "message": "chore: add shared evaluation rubric for Playroom contributions",
+        "sha": "bc02523"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-BackBurner/c2m-playroom-heartline-sprint",
+      "created_at": "2026-04-26T02:12:58Z",
+      "pushed_at": "2026-04-26T02:22:31Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/c2m-playroom-heartline-sprint",
+        "date": "2026-04-26T02:12:56Z",
+        "message": "feat: add whitepaper and prototype screen",
+        "sha": "f9737ca"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/c2m-playroom-heartline-sprint",
+        "date": "2026-04-26T02:22:28Z",
+        "message": "chore: add shared evaluation rubric for Playroom contributions",
+        "sha": "9461210"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-Inc/claim-checker",
+      "created_at": "2026-11-14T01:32:59Z",
+      "pushed_at": "2026-11-25T15:06:40Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "Teambotics-Inc/claim-checker",
+        "date": "2026-11-14T01:39:56Z",
+        "message": "Initial commit",
+        "sha": "f42b870"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-Inc/claim-checker",
+        "date": "2026-11-25T15:06:39Z",
+        "message": "chore: initialize TrackerBuddy (Claim Checker, CC) \u2014 CC-1: dedicated OSINT study / OSINT section",
+        "sha": "b5d5591"
+      },
+      "languages": {
+        "HTML": 22568
+      }
+    },
+    {
+      "repo": "nickhilster/4age",
+      "created_at": "2026-11-25T21:28:35Z",
+      "pushed_at": "2026-11-25T21:28:58Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/4age",
+        "date": "2026-11-25T21:28:53Z",
+        "message": "Add README.md \u2014 4Age protocol publication",
+        "sha": "3b7940a"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/4age",
+        "date": "2026-11-25T21:28:58Z",
+        "message": "Add LICENSE \u2014 4Age protocol publication",
+        "sha": "4a96abf"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/Ganesha-108",
+      "created_at": "2026-09-19T10:49:41Z",
+      "pushed_at": "2026-11-08T22:43:11Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/Ganesha-108",
+        "date": "2026-09-14T21:38:21Z",
+        "message": "Add Ganesha artworks 01-36",
+        "sha": "857a809"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Ganesha-108",
+        "date": "2026-10-01T22:28:19Z",
+        "message": "docs(brand): add NikDesign credit line (#2)",
+        "sha": "43ae8ef"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/ResponseBuddy",
+      "created_at": "2026-09-18T12:26:16Z",
+      "pushed_at": "2026-10-01T22:28:54Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/ResponseBuddy",
+        "date": "2026-09-18T12:26:13Z",
+        "message": "Initial commit: rebrand to ResponseBuddy",
+        "sha": "13c35ad"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ResponseBuddy",
+        "date": "2026-10-01T22:28:54Z",
+        "message": "Add Teambotics credit line to sidebar and sign-in card (#1)",
+        "sha": "75040bf"
+      },
+      "languages": {
+        "TypeScript": 52684,
+        "HTML": 27831,
+        "JavaScript": 6607
+      }
+    },
+    {
+      "repo": "nickhilster/bob-the-bouncer-playbooks",
+      "created_at": "2026-10-17T19:14:28Z",
+      "pushed_at": "2026-11-23T17:42:27Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/bob-the-bouncer-playbooks",
+        "date": "2026-10-17T19:14:24Z",
+        "message": "Add initial scam playbook seeds",
+        "sha": "db27a33"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/bob-the-bouncer-playbooks",
+        "date": "2026-11-23T17:42:22Z",
+        "message": "Add standalone Canadian Scam Guide site",
+        "sha": "21b6db4"
+      },
+      "languages": {
+        "HTML": 7886
+      }
+    },
+    {
+      "repo": "nickhilster/fielo-chatbot",
+      "created_at": "2026-11-24T21:30:54Z",
+      "pushed_at": "2026-11-24T21:35:26Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/fielo-chatbot",
+        "date": "2026-11-24T21:30:56Z",
+        "message": "Initial commit",
+        "sha": "f2c1e00"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/fielo-chatbot",
+        "date": "2026-11-24T21:35:26Z",
+        "message": "Outreach draft: add TeamBotics products line (LTB Buddy, Ryfine, CodexSidecar, Claim Checker, StoryTeller)",
+        "sha": "21d9e0b"
+      },
+      "languages": {
+        "HTML": 7838212,
+        "TypeScript": 34326,
+        "Python": 29915,
+        "CSS": 2444,
+        "JavaScript": 300
+      }
+    },
+    {
+      "repo": "nickhilster/humanity-speaks",
+      "created_at": "2026-11-04T15:29:59Z",
+      "pushed_at": "2026-11-04T15:31:21Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/humanity-speaks",
+        "date": "2026-11-04T15:31:15Z",
+        "message": "docs: initialize Humanity Speaks public source and migration plan",
+        "sha": "add5fba"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/humanity-speaks",
+        "date": "2026-11-04T15:31:21Z",
+        "message": "docs: initialize Humanity Speaks public source and migration plan",
+        "sha": "e5c529d"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/jev-workflow-evaluator",
+      "created_at": "2026-09-28T11:47:54Z",
+      "pushed_at": "2026-09-29T20:17:48Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/jev-workflow-evaluator",
+        "date": "2026-09-28T11:47:52Z",
+        "message": "Initial Jev Workflow Evaluator MCP server",
+        "sha": "5974fdf"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/jev-workflow-evaluator",
+        "date": "2026-09-28T12:57:35Z",
+        "message": "Add explicit Jev on off comparison procedure",
+        "sha": "6990b50"
+      },
+      "languages": {
+        "JavaScript": 5765
+      }
+    },
+    {
+      "repo": "nickhilster/provenance-lab",
+      "created_at": "2026-09-12T17:18:08Z",
+      "pushed_at": "2026-10-27T01:29:17Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/provenance-lab",
+        "date": "2026-09-12T17:18:01Z",
+        "message": "Build Provenance Lab research workspace",
+        "sha": "c91f206"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/provenance-lab",
+        "date": "2026-10-03T23:31:47Z",
+        "message": "Merge pull request #2 from nickhilster/tracker/drafted-tickets",
+        "sha": "bc1b4d4"
+      },
+      "languages": {
+        "HTML": 21002,
+        "JavaScript": 9271
+      }
+    },
+    {
+      "repo": "nickhilster/symphony-sync",
+      "created_at": "2026-09-26T16:54:55Z",
+      "pushed_at": "2026-11-08T22:44:16Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/symphony-sync",
+        "date": "2026-09-27T12:18:29Z",
+        "message": "Add initial Symphony Files mirror",
+        "sha": "8ee5532"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/symphony-sync",
+        "date": "2026-10-07T17:37:36Z",
+        "message": "chore: remove credit probe test file",
+        "sha": "fd1eb64"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/transmission-happy-journey",
+      "created_at": "2026-10-27T12:49:31Z",
+      "pushed_at": "2026-10-27T13:53:25Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 3,
+      "first_commit_2026": {
+        "repo": "nickhilster/transmission-happy-journey",
+        "date": "2026-10-27T12:49:54Z",
+        "message": "Add private Transmission archive",
+        "sha": "81748c9"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/transmission-happy-journey",
+        "date": "2026-10-27T13:07:26Z",
+        "message": "docs: add David's source-aware analysis of Transmission / Happy Journey",
+        "sha": "15c495f"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-BackBurner/LumaCo",
+      "created_at": "2026-05-23T17:24:25Z",
+      "pushed_at": "2026-05-23T17:24:27Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/LumaCo",
+        "date": "2026-05-23T17:13:01Z",
+        "message": "feat: initial LumaCo release \u2014 54 high contrast light themes across 6 families",
+        "sha": "25862f3"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/LumaCo",
+        "date": "2026-05-23T17:24:19Z",
+        "message": "chore: align repository metadata and add license",
+        "sha": "44d87df"
+      },
+      "languages": {
+        "TypeScript": 7763
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/dyknow-demo-app",
+      "created_at": "2026-05-25T18:29:00Z",
+      "pushed_at": "2026-05-28T03:04:09Z",
+      "primary_language": "CSS",
+      "fork": false,
+      "private": false,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/dyknow-demo-app",
+        "date": "2026-05-25T18:24:39Z",
+        "message": "Initial commit from Create Next App",
+        "sha": "ae777ff"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/dyknow-demo-app",
+        "date": "2026-05-25T18:28:52Z",
+        "message": "chore: create phase 3 demo baseline",
+        "sha": "fee6467"
+      },
+      "languages": {
+        "CSS": 3129,
+        "TypeScript": 2709,
+        "JavaScript": 465
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/tracker-sync-board",
+      "created_at": "2026-02-18T23:55:54Z",
+      "pushed_at": "2026-02-19T00:34:02Z",
+      "primary_language": "TypeScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/tracker-sync-board",
+        "date": "2026-02-18T23:55:44Z",
+        "message": "feat: scaffold standalone VS Code tracker sync extension",
+        "sha": "9c7dbf1"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/tracker-sync-board",
+        "date": "2026-02-19T00:33:59Z",
+        "message": "feat: ship concrete tracker v1 with roadmap seeding and milestone UI",
+        "sha": "93d0bdc"
+      },
+      "languages": {
+        "TypeScript": 12572,
+        "JavaScript": 10206,
+        "CSS": 3587,
+        "HTML": 3375
+      }
+    },
+    {
+      "repo": "nickhilster/MDownManager-releases",
+      "created_at": "2026-08-17T15:19:18Z",
+      "pushed_at": "2026-10-01T22:28:10Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/MDownManager-releases",
+        "date": "2026-08-17T15:19:26Z",
+        "message": "init",
+        "sha": "b2c3510"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/MDownManager-releases",
+        "date": "2026-10-01T22:28:10Z",
+        "message": "docs(brand): add README with Teambotics credit line (#1)",
+        "sha": "14ebe1f"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/alex",
+      "created_at": "2026-09-08T11:57:25Z",
+      "pushed_at": "2026-09-29T04:24:12Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/alex",
+        "date": "2026-09-08T11:55:10Z",
+        "message": "feat: establish Alex business operating system",
+        "sha": "cc9f6e0"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/alex",
+        "date": "2026-09-17T20:34:55Z",
+        "message": "chore: backup uncommitted changes (2026-09-17)",
+        "sha": "f932e70"
+      },
+      "languages": {
+        "Python": 11630
+      }
+    },
+    {
+      "repo": "nickhilster/bob-the-bouncer",
+      "created_at": "2026-10-17T16:02:58Z",
+      "pushed_at": "2026-10-18T03:10:50Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/bob-the-bouncer",
+        "date": "2026-10-17T16:02:53Z",
+        "message": "Add Bob the Bouncer product planning package",
+        "sha": "9bb1a3f"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/bob-the-bouncer",
+        "date": "2026-10-18T03:10:48Z",
+        "message": "Add Muse Bob demo assets",
+        "sha": "7bbf072"
+      },
+      "languages": {
+        "HTML": 507524
+      }
+    },
+    {
+      "repo": "nickhilster/claim-checker-ground-news",
+      "created_at": "2026-11-14T03:46:18Z",
+      "pushed_at": "2026-11-14T03:46:51Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/claim-checker-ground-news",
+        "date": "2026-11-14T03:46:38Z",
+        "message": "Ground News \u2014 Claim Checker audit + StoryTeller story",
+        "sha": "e931703"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/claim-checker-ground-news",
+        "date": "2026-11-14T03:46:50Z",
+        "message": "Add the audit record and the StoryTeller story",
+        "sha": "add8051"
+      },
+      "languages": {
+        "HTML": 134454
+      }
+    },
+    {
+      "repo": "nickhilster/claim-checker-paradox",
+      "created_at": "2026-11-24T23:07:51Z",
+      "pushed_at": "2026-11-24T23:08:13Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/claim-checker-paradox",
+        "date": "2026-11-24T23:07:53Z",
+        "message": "Initial commit",
+        "sha": "7c84de5"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/claim-checker-paradox",
+        "date": "2026-11-24T23:08:11Z",
+        "message": "Operation Front Door \u2014 Claim Checker audit as a StoryTeller story (dogfood build, visual check passed 2026-11-24)",
+        "sha": "6dc8944"
+      },
+      "languages": {
+        "HTML": 117732
+      }
+    },
+    {
+      "repo": "nickhilster/espanso",
+      "created_at": "2026-10-17T06:53:19Z",
+      "pushed_at": "2026-10-18T15:45:25Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/espanso",
+        "date": "2026-10-17T06:53:18Z",
+        "message": "Add portable Espanso rules and maintenance guide",
+        "sha": "db7a3e6"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/espanso",
+        "date": "2026-10-18T15:45:24Z",
+        "message": "Reset rules to clean slate",
+        "sha": "a9f6eae"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/fragile-ware-chat-replay",
+      "created_at": "2026-11-09T19:42:50Z",
+      "pushed_at": "2026-11-09T19:44:17Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/fragile-ware-chat-replay",
+        "date": "2026-11-09T19:43:40Z",
+        "message": "Extract replays from kin-ubuntu: provenance README (snapshot at 554adf1c, 2026-11-09)",
+        "sha": "d6a2969"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/fragile-ware-chat-replay",
+        "date": "2026-11-09T19:44:16Z",
+        "message": "Add both replay sites, blob-identical to kin-ubuntu at 554adf1c (2026-11-09)",
+        "sha": "502f0ba"
+      },
+      "languages": {
+        "HTML": 131931,
+        "Python": 8486
+      }
+    },
+    {
+      "repo": "nickhilster/moat-observer",
+      "created_at": "2026-09-16T15:10:36Z",
+      "pushed_at": "2026-09-29T04:25:13Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/moat-observer",
+        "date": "2026-09-16T15:10:30Z",
+        "message": "Initialize Moat Observer Phase 1",
+        "sha": "6a109bf"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/moat-observer",
+        "date": "2026-09-16T15:32:09Z",
+        "message": "Add ElevenLabs end-to-end dogfood baseline",
+        "sha": "01f0b34"
+      },
+      "languages": {
+        "Python": 145154
+      }
+    },
+    {
+      "repo": "nickhilster/poko-releases",
+      "created_at": "2026-09-02T23:54:09Z",
+      "pushed_at": "2026-10-01T22:28:06Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/poko-releases",
+        "date": "2026-09-02T23:54:29Z",
+        "message": "docs: initial README for Poko public releases",
+        "sha": "db44bb5"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/poko-releases",
+        "date": "2026-10-01T22:28:06Z",
+        "message": "chore(brand): Teambotics credit line and canonical links (#1)",
+        "sha": "b0c44cc"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/ssh-status-console",
+      "created_at": "2026-11-14T19:46:32Z",
+      "pushed_at": "2026-11-14T19:46:47Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/ssh-status-console",
+        "date": "2026-11-14T19:46:36Z",
+        "message": "Initial commit \u2014 SSH Buddy status console (source of the dell-nik + legion-win installs)",
+        "sha": "769cf8f"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ssh-status-console",
+        "date": "2026-11-14T19:46:46Z",
+        "message": "Add console source: SPEC, SSH-BUDDY-SPEC, adapters (win/linux), www UI, agents registry",
+        "sha": "a9eca35"
+      },
+      "languages": {
+        "Python": 26142,
+        "HTML": 8195
+      }
+    },
+    {
+      "repo": "nickhilster/yodha",
+      "created_at": "2026-11-14T00:08:38Z",
+      "pushed_at": "2026-11-14T00:12:38Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 2,
+      "first_commit_2026": {
+        "repo": "nickhilster/yodha",
+        "date": "2026-11-14T00:08:39Z",
+        "message": "Initial commit",
+        "sha": "d849aaa"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/yodha",
+        "date": "2026-11-14T00:12:37Z",
+        "message": "Yodha archive import: design seed (2026) + recovered 2010-2011 research, character and build artifacts",
+        "sha": "91748e1"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-BackBurner/boardy-at-the-desk-releases",
+      "created_at": "2026-08-03T15:27:42Z",
+      "pushed_at": "2026-08-07T14:55:43Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/boardy-at-the-desk-releases",
+        "date": "2026-08-03T15:27:43Z",
+        "message": "Initial commit",
+        "sha": "edf9b94"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/boardy-at-the-desk-releases",
+        "date": "2026-08-03T15:27:43Z",
+        "message": "Initial commit",
+        "sha": "edf9b94"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "Teambotics-BackBurner/create-hip",
+      "created_at": "2026-05-28T19:42:50Z",
+      "pushed_at": "2026-05-28T19:42:54Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": false,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/create-hip",
+        "date": "2026-05-28T19:42:49Z",
+        "message": "Initial commit",
+        "sha": "d8d7a0d"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/create-hip",
+        "date": "2026-05-28T19:42:49Z",
+        "message": "Initial commit",
+        "sha": "d8d7a0d"
+      },
+      "languages": {
+        "JavaScript": 13802
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/smart-akwesasne",
+      "created_at": "2026-04-02T19:29:11Z",
+      "pushed_at": "2026-04-02T19:29:15Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": false,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/smart-akwesasne",
+        "date": "2026-04-02T19:29:06Z",
+        "message": "Initial commit: Smart Akwesasne project page",
+        "sha": "4c33d8c"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/smart-akwesasne",
+        "date": "2026-04-02T19:29:06Z",
+        "message": "Initial commit: Smart Akwesasne project page",
+        "sha": "4c33d8c"
+      },
+      "languages": {
+        "HTML": 25327
+      }
+    },
+    {
+      "repo": "Teambotics-BackBurner/spec",
+      "created_at": "2026-05-28T19:42:45Z",
+      "pushed_at": "2026-05-28T19:42:49Z",
+      "primary_language": null,
+      "fork": false,
+      "private": false,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "Teambotics-BackBurner/spec",
+        "date": "2026-05-28T19:42:44Z",
+        "message": "Initial commit",
+        "sha": "ba493af"
+      },
+      "latest_commit_2026": {
+        "repo": "Teambotics-BackBurner/spec",
+        "date": "2026-05-28T19:42:44Z",
+        "message": "Initial commit",
+        "sha": "ba493af"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/ClaudeSidecar",
+      "created_at": "2026-10-06T12:04:36Z",
+      "pushed_at": "2026-10-17T23:59:44Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/ClaudeSidecar",
+        "date": "2026-10-06T12:04:35Z",
+        "message": "Initialize Claude Sidecar product scaffold",
+        "sha": "0970a1a"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/ClaudeSidecar",
+        "date": "2026-10-06T12:04:35Z",
+        "message": "Initialize Claude Sidecar product scaffold",
+        "sha": "0970a1a"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/Curious2Know",
+      "created_at": "2026-06-01T18:57:55Z",
+      "pushed_at": "2026-06-01T18:58:00Z",
+      "primary_language": "PowerShell",
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/Curious2Know",
+        "date": "2026-06-01T18:57:17Z",
+        "message": "feat: Add initial structure and processes for Curious2Know project",
+        "sha": "2b97801"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Curious2Know",
+        "date": "2026-06-01T18:57:17Z",
+        "message": "feat: Add initial structure and processes for Curious2Know project",
+        "sha": "2b97801"
+      },
+      "languages": {
+        "PowerShell": 16803
+      }
+    },
+    {
+      "repo": "nickhilster/IKO_knowledge_Integrator--IKOKI-",
+      "created_at": "2026-03-26T23:01:53Z",
+      "pushed_at": "2026-03-26T23:01:59Z",
+      "primary_language": "HTML",
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/IKO_knowledge_Integrator--IKOKI-",
+        "date": "2026-03-26T23:01:56Z",
+        "message": "first commit",
+        "sha": "ebe8dd4"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/IKO_knowledge_Integrator--IKOKI-",
+        "date": "2026-03-26T23:01:56Z",
+        "message": "first commit",
+        "sha": "ebe8dd4"
+      },
+      "languages": {
+        "HTML": 46716
+      }
+    },
+    {
+      "repo": "nickhilster/Kin-OS-website",
+      "created_at": "2026-10-25T17:14:05Z",
+      "pushed_at": "2026-10-26T15:18:50Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/Kin-OS-website",
+        "date": "2026-10-25T17:14:17Z",
+        "message": "Initial commit (repository placeholder; content arrives via PR)",
+        "sha": "bf01656"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/Kin-OS-website",
+        "date": "2026-10-25T17:14:17Z",
+        "message": "Initial commit (repository placeholder; content arrives via PR)",
+        "sha": "bf01656"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/We",
+      "created_at": "2026-10-24T17:41:16Z",
+      "pushed_at": "2026-10-24T18:28:46Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/We",
+        "date": "2026-10-24T17:41:17Z",
+        "message": "Initial commit",
+        "sha": "d89342e"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/We",
+        "date": "2026-10-24T17:41:17Z",
+        "message": "Initial commit",
+        "sha": "d89342e"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/boardy108",
+      "created_at": "2026-10-01T17:50:49Z",
+      "pushed_at": "2026-10-01T17:51:01Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/boardy108",
+        "date": "2026-10-01T17:50:44Z",
+        "message": "Boardy 108: pipeline, project, and 108 final stills",
+        "sha": "1db102b"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/boardy108",
+        "date": "2026-10-01T17:50:44Z",
+        "message": "Boardy 108: pipeline, project, and 108 final stills",
+        "sha": "1db102b"
+      },
+      "languages": {
+        "Python": 305670,
+        "PowerShell": 21970,
+        "HTML": 7864
+      }
+    },
+    {
+      "repo": "nickhilster/diagram-studio",
+      "created_at": "2026-09-25T23:22:55Z",
+      "pushed_at": "2026-09-29T04:24:22Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/diagram-studio",
+        "date": "2026-09-25T23:22:51Z",
+        "message": "Initial Diagram Studio: topic brief -> diagrammatic explainer",
+        "sha": "4c781cb"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/diagram-studio",
+        "date": "2026-09-25T23:22:51Z",
+        "message": "Initial Diagram Studio: topic brief -> diagrammatic explainer",
+        "sha": "4c781cb"
+      },
+      "languages": {
+        "Python": 63940,
+        "HTML": 6847
+      }
+    },
+    {
+      "repo": "nickhilster/fran",
+      "created_at": "2026-10-03T04:24:11Z",
+      "pushed_at": "2026-10-03T04:24:15Z",
+      "primary_language": "Python",
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/fran",
+        "date": "2026-10-03T04:24:00Z",
+        "message": "Preserve local FRAN implementation and specifications",
+        "sha": "af7074f"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/fran",
+        "date": "2026-10-03T04:24:00Z",
+        "message": "Preserve local FRAN implementation and specifications",
+        "sha": "af7074f"
+      },
+      "languages": {
+        "Python": 23403
+      }
+    },
+    {
+      "repo": "nickhilster/nik-knowledge-spine",
+      "created_at": "2026-07-09T15:35:58Z",
+      "pushed_at": "2026-07-09T15:36:02Z",
+      "primary_language": "JavaScript",
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/nik-knowledge-spine",
+        "date": "2026-07-09T15:35:43Z",
+        "message": "chore: scaffold knowledge spine mvp",
+        "sha": "861e441"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/nik-knowledge-spine",
+        "date": "2026-07-09T15:35:43Z",
+        "message": "chore: scaffold knowledge spine mvp",
+        "sha": "861e441"
+      },
+      "languages": {
+        "JavaScript": 15826
+      }
+    },
+    {
+      "repo": "nickhilster/nik-papers",
+      "created_at": "2026-09-25T18:13:58Z",
+      "pushed_at": "2026-09-29T04:26:17Z",
+      "primary_language": "PowerShell",
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/nik-papers",
+        "date": "2026-09-25T18:13:40Z",
+        "message": "Add Messages to Myself wallpaper collection",
+        "sha": "f5b65e8"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/nik-papers",
+        "date": "2026-09-25T18:13:40Z",
+        "message": "Add Messages to Myself wallpaper collection",
+        "sha": "f5b65e8"
+      },
+      "languages": {
+        "PowerShell": 33274
+      }
+    },
+    {
+      "repo": "nickhilster/nik-style",
+      "created_at": "2026-09-18T16:14:20Z",
+      "pushed_at": "2026-09-18T23:34:17Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/nik-style",
+        "date": "2026-09-18T23:34:17Z",
+        "message": "Add agent-readable chat updates inbox",
+        "sha": "3fb23b7"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/nik-style",
+        "date": "2026-09-18T23:34:17Z",
+        "message": "Add agent-readable chat updates inbox",
+        "sha": "3fb23b7"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/session-exports-backup",
+      "created_at": "2026-11-08T22:31:26Z",
+      "pushed_at": "2026-11-08T22:31:31Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/session-exports-backup",
+        "date": "2026-09-17T20:32:52Z",
+        "message": "chore: initial 6 session exports (2026-09-17)",
+        "sha": "a3ebd3c"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/session-exports-backup",
+        "date": "2026-09-17T20:32:52Z",
+        "message": "chore: initial 6 session exports (2026-09-17)",
+        "sha": "a3ebd3c"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/studio-test-001",
+      "created_at": "2026-09-19T02:56:07Z",
+      "pushed_at": "2026-09-19T02:56:10Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 1,
+      "first_commit_2026": {
+        "repo": "nickhilster/studio-test-001",
+        "date": "2026-09-19T02:56:07Z",
+        "message": "Initialise studio-test-001: a disposable proving ground for Studio",
+        "sha": "07d52b0"
+      },
+      "latest_commit_2026": {
+        "repo": "nickhilster/studio-test-001",
+        "date": "2026-09-19T02:56:07Z",
+        "message": "Initialise studio-test-001: a disposable proving ground for Studio",
+        "sha": "07d52b0"
+      },
+      "languages": {}
+    },
+    {
+      "repo": "nickhilster/a16z",
+      "created_at": "2026-11-08T22:27:37Z",
+      "pushed_at": "2026-11-08T22:27:38Z",
+      "primary_language": null,
+      "fork": false,
+      "private": true,
+      "commits_2026": 0,
+      "first_commit_2026": null,
+      "latest_commit_2026": null,
+      "note": "empty repo (409)",
+      "languages": {}
+    }
+  ],
+  "total_commits_2026_repos": 86926,
+  "repos_created_2026": [
+    "Teambotics-Inc/hermes-agent",
+    "nickhilster/clawd-on-mobile-teambotics",
+    "Teambotics-OSS/deskbuddy",
+    "Teambotics-BackBurner/headroom-teambotics-mix",
+    "nickhilster/ryfine",
+    "nickhilster/ltb-buddy",
+    "nickhilster/portfolio-website",
+    "nickhilster/noah-instinct-review",
+    "nickhilster/kin-ubuntu",
+    "nickhilster/BLOGS",
+    "nickhilster/standing-agents",
+    "nickhilster/teambotics-website",
+    "nickhilster/openpets",
+    "nickhilster/Code2Motion",
+    "nickhilster/Teambotics",
+    "nickhilster/hangar",
+    "nickhilster/DyKnow",
+    "nickhilster/groundedai-saas-plan",
+    "nickhilster/operation-front-door",
+    "nickhilster/boardy-investigation",
+    "nickhilster/BoardyAnimated",
+    "nickhilster/MDownManager",
+    "nickhilster/ai-usage-viewer",
+    "nickhilster/RedactorBuddy",
+    "nickhilster/fragileware",
+    "nickhilster/working-surface",
+    "nickhilster/jd-microsites",
+    "nickhilster/hermes-agent",
+    "nickhilster/CodeConductor",
+    "nickhilster/instinct-dashboard",
+    "nickhilster/DJ-poko",
+    "nickhilster/AgentSurface",
+    "nickhilster/audio-studio",
+    "nickhilster/poko",
+    "nickhilster/claim-checker",
+    "nickhilster/operate-ubuntu",
+    "nickhilster/ryfine-c2m",
+    "Teambotics-BackBurner/agentsync",
+    "nickhilster/BOSS",
+    "nickhilster/Project-OPS",
+    "nickhilster/TribalScale-interview",
+    "nickhilster/EternalSunshine.md",
+    "nickhilster/FileBuddy",
+    "nickhilster/muse-proposal",
+    "nickhilster/Ralph-saves-the-Internet",
+    "nickhilster/Legion-PanelForge",
+    "nickhilster/operate-windows",
+    "nickhilster/Kin-OS-Codex-run",
+    "Teambotics-Inc/StoryTeller",
+    "nickhilster/Emogent",
+    "nickhilster/CodexSidecar",
+    "nickhilster/Convergence",
+    "nickhilster/Small-Wonder",
+    "nickhilster/Design-Of-Agentic-Things",
+    "nickhilster/ComicBotics",
+    "nickhilster/flashbacks",
+    "nickhilster/neural-breach",
+    "nickhilster/open-news-desk",
+    "nickhilster/Chess-mess",
+    "nickhilster/plex-media-workflows",
+    "nickhilster/The-blue-gradient",
+    "nickhilster/trackerbuddy",
+    "nickhilster/Buy-Local-4-Local",
+    "nickhilster/FeatureBuddy",
+    "nickhilster/Geek-Doctor",
+    "nickhilster/Pulse-Typer-Agent",
+    "nickhilster/LTB-Tribunal-Case",
+    "nickhilster/teambotics-knowledge",
+    "nickhilster/RMT-BUDDY",
+    "Teambotics-BackBurner/Nik-Agents",
+    "nickhilster/boardy4age",
+    "nickhilster/instinct-storyteller",
+    "nickhilster/tno-toronto-site",
+    "nickhilster/Testing-Walking-and-talking",
+    "nickhilster/context-mesh",
+    "nickhilster/ojasviq-site",
+    "nickhilster/symphony-x-boardy-private",
+    "Teambotics-BackBurner/Techedelic2Dlogo-interactive",
+    "nickhilster/how-is-waldo",
+    "nickhilster/opensync",
+    "nickhilster/ubuntu-experience",
+    "nickhilster/Story-Nikhil-Khedkar",
+    "Teambotics-Inc/etcls",
+    "nickhilster/Voice-agents",
+    "Teambotics-BackBurner/focus-flow-matrix",
+    "Teambotics-BackBurner/nebula-generative-app",
+    "Teambotics-OSS/notebooklm-mcp",
+    "nickhilster/AgentWinSync",
+    "nickhilster/Mecha-What",
+    "nickhilster/symphony-x-boardy",
+    "nickhilster/Provenance",
+    "Teambotics-Inc/flowrite",
+    "nickhilster/it-takes-the-village",
+    "nickhilster/CuriousBot",
+    "nickhilster/friends.md",
+    "nickhilster/session-exports-personal-pro",
+    "Teambotics-BackBurner/HIP.md",
+    "Teambotics-BackBurner/genfractals",
+    "nickhilster/Code2Motion-Releases",
+    "nickhilster/EternalSunshineCaptured",
+    "nickhilster/audiorbits",
+    "nickhilster/disclosure-cut",
+    "nickhilster/ganesha-108-gallery",
+    "nickhilster/sunny-scanning-practice",
+    "nickhilster/takeitandgo",
+    "Teambotics-BackBurner/c2m-playroom-electric-sheep-cathedral",
+    "nickhilster/CleanUp-Buddy",
+    "nickhilster/RepoSteward",
+    "nickhilster/echomimic-automation",
+    "nickhilster/verify-teambotics",
+    "Teambotics-BackBurner/c2m-playroom-breathloom-garden",
+    "Teambotics-BackBurner/c2m-playroom-empathy-exchange",
+    "Teambotics-BackBurner/c2m-playroom-heartline-sprint",
+    "Teambotics-Inc/claim-checker",
+    "nickhilster/4age",
+    "nickhilster/Ganesha-108",
+    "nickhilster/ResponseBuddy",
+    "nickhilster/bob-the-bouncer-playbooks",
+    "nickhilster/fielo-chatbot",
+    "nickhilster/humanity-speaks",
+    "nickhilster/jev-workflow-evaluator",
+    "nickhilster/provenance-lab",
+    "nickhilster/symphony-sync",
+    "nickhilster/transmission-happy-journey",
+    "Teambotics-BackBurner/LumaCo",
+    "Teambotics-BackBurner/dyknow-demo-app",
+    "Teambotics-BackBurner/tracker-sync-board",
+    "nickhilster/MDownManager-releases",
+    "nickhilster/alex",
+    "nickhilster/bob-the-bouncer",
+    "nickhilster/claim-checker-ground-news",
+    "nickhilster/claim-checker-paradox",
+    "nickhilster/espanso",
+    "nickhilster/fragile-ware-chat-replay",
+    "nickhilster/moat-observer",
+    "nickhilster/poko-releases",
+    "nickhilster/ssh-status-console",
+    "nickhilster/yodha",
+    "Teambotics-BackBurner/boardy-at-the-desk-releases",
+    "Teambotics-BackBurner/create-hip",
+    "Teambotics-BackBurner/smart-akwesasne",
+    "Teambotics-BackBurner/spec",
+    "nickhilster/ClaudeSidecar",
+    "nickhilster/Curious2Know",
+    "nickhilster/IKO_knowledge_Integrator--IKOKI-",
+    "nickhilster/Kin-OS-website",
+    "nickhilster/We",
+    "nickhilster/boardy108",
+    "nickhilster/diagram-studio",
+    "nickhilster/fran",
+    "nickhilster/nik-knowledge-spine",
+    "nickhilster/nik-papers",
+    "nickhilster/nik-style",
+    "nickhilster/session-exports-backup",
+    "nickhilster/studio-test-001",
+    "nickhilster/a16z"
+  ],
+  "languages_top": {
+    "Python": 145047054,
+    "HTML": 69379387,
+    "TypeScript": 64705264,
+    "JavaScript": 32686705,
+    "Rust": 3580250,
+    "CSS": 2541671,
+    "Kotlin": 2205193,
+    "Astro": 1576096
+  },
+  "earliest_commit_2026": {
+    "repo": "Teambotics-BackBurner/headroom-teambotics-mix",
+    "date": "2026-01-07T07:16:58Z",
+    "message": "Initial commit: Headroom SDK - LLM context optimization toolkit",
+    "sha": "9c7d451"
+  },
+  "latest_commit_2026": {
+    "repo": "nickhilster/teambotics-website",
+    "date": "2026-12-02T14:08:38Z",
+    "message": "c22: Senate adopts committee report Dec 1, bill at third reading",
+    "sha": "f67cf62"
+  },
+  "authored_pass": {
+    "method": "GET /repos/{owner}/{repo}/commits?author=nickhilster&since=2026-01-01T05:00:00Z&until=2026-12-03T05:00:00Z, per_page=1 Link-header count; only repos with >=20 all-author commits in 2026 (62 repos)",
+    "total_authored_in_measured_repos": 7583,
+    "top": [
+      {
+        "repo": "nickhilster/ryfine",
+        "authored_commits": 906
+      },
+      {
+        "repo": "nickhilster/portfolio-website",
+        "authored_commits": 853
+      },
+      {
+        "repo": "nickhilster/noah-instinct-review",
+        "authored_commits": 791
+      },
+      {
+        "repo": "nickhilster/ltb-buddy",
+        "authored_commits": 718
+      },
+      {
+        "repo": "nickhilster/kin-ubuntu",
+        "authored_commits": 456
+      },
+      {
+        "repo": "nickhilster/BLOGS",
+        "authored_commits": 433
+      },
+      {
+        "repo": "nickhilster/standing-agents",
+        "authored_commits": 421
+      },
+      {
+        "repo": "nickhilster/teambotics-website",
+        "authored_commits": 352
+      },
+      {
+        "repo": "nickhilster/Teambotics",
+        "authored_commits": 185
+      },
+      {
+        "repo": "nickhilster/Code2Motion",
+        "authored_commits": 177
+      },
+      {
+        "repo": "nickhilster/hangar",
+        "authored_commits": 172
+      },
+      {
+        "repo": "nickhilster/DyKnow",
+        "authored_commits": 153
+      },
+      {
+        "repo": "nickhilster/operation-front-door",
+        "authored_commits": 115
+      },
+      {
+        "repo": "nickhilster/groundedai-saas-plan",
+        "authored_commits": 114
+      },
+      {
+        "repo": "nickhilster/boardy-investigation",
+        "authored_commits": 105
+      }
+    ]
+  },
+  "languages_top_nonfork": {
+    "HTML": 68724352,
+    "JavaScript": 21741629,
+    "TypeScript": 18932978,
+    "Python": 3255644,
+    "CSS": 2065859,
+    "Astro": 1576096,
+    "MDX": 1504344,
+    "Kotlin": 1486805
+  },
+  "totals": {
+    "all_author_commits_all_repos": 86926,
+    "all_author_commits_nonfork_repos": 10294,
+    "all_author_commits_fork_repos": 76632,
+    "repos_in_universe": 157,
+    "repos_with_2026_activity_or_creation": 156,
+    "repos_created_2026_count": 156
+  },
+  "notes": [
+    "All-author per-repo commit counts count every commit in the repo dated in 2026, including imported upstream history in forks (e.g. Teambotics-Inc/hermes-agent, a fork created 2026-11-17, contributes 73,785) \u2014 use authored_pass for Nik's own commits.",
+    "GraphQL totalCommitContributions (1,404) counts only commits meeting GitHub's contribution rules; the contribution calendar total (10,704) is the profile-graph number and includes contributions the breakdown buckets count differently. Both reported as returned.",
+    "Anchor cross-check: RyFine 963 all-author commits (census said ~963) and Code2Motion 185 match; LTB Buddy 871 vs census ~872 (off by one, windowing)."
+  ]
+}
